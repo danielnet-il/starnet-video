@@ -1,0 +1,13 @@
+{
+"title":"A Stranger Online Is Suddenly Friendly - and Talks About Crypto. Red Flag?",
+"caption":"Educational only. Not financial advice. FBI reports, covered by Fox Business and CoinDesk, say crypto investment fraud is the leading crypto scam category, costing victims billions of dollars. Many start with a friendly stranger online. AI-generated voice. Have you ever received a message like this? Educational only. Not financial advice.",
+"hashtags":"#crypto #cryptoscam #pigbutchering #cryptosafety #learncrypto",
+"publish":true,
+"scenes":[
+{"head":"SCAM WARNING","icon":"hook","hook":"A NEW ONLINE FRIEND JUST MENTIONED CRYPTO","color":"red","narration":"A new online friend just mentioned crypto. Be careful."},
+{"head":"THE TRICK","icon":"hook","hook":"FRIENDSHIP FIRST. FAKE INVESTMENT SECOND.","color":"yellow","narration":"FBI reports describe scammers who build a friendship or romance online, then push a fake crypto investment site."},
+{"head":"RED FLAGS","icon":"checklist","items":["STRANGER, WRONG NUMBER","TIPS ON A PRIVATE APP","SMALL WIN, THEN BIGGER"],"narration":"Red flags: a stranger who messages by chance, tips on a private app, and a small early win that invites a bigger deposit."},
+{"head":"THE FIX","icon":"hook","hook":"NEVER INVEST ON A STRANGER'S TIP","color":"green","narration":"Never send money to a site a stranger recommends. Stop talking to them, and report it to official agencies."},
+{"head":"ONE CRYPTO BASIC A DAY","icon":"outro","foot":"Educational only. Not financial advice.","narration":"Follow for one crypto basic a day. Educational only. Not financial advice."}
+]
+}
