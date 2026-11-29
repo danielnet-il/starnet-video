@@ -1,0 +1,13 @@
+{
+"title":"Is Crypto Mostly Used by Criminals? What the Data Says",
+"caption":"Educational only. Not financial advice. Chainalysis estimates illicit crypto addresses received about one hundred fifty-four billion dollars in 2025, under one percent of volume; TRM Labs reports about one hundred fifty-eight billion, roughly one point two percent (The Block, Jan 2026). Small share, but a record in dollars. AI-generated voice. Did this surprise you? Educational only. Not financial advice.",
+"hashtags":"#crypto #mythvsfact #cryptofacts #learncrypto #blockchain",
+"publish":true,
+"scenes":[
+{"head":"MYTH VS FACT","icon":"hook","hook":"IS CRYPTO MOSTLY FOR CRIMINALS?","color":"yellow","narration":"Is crypto mostly used by criminals? Let's check the data."},
+{"head":"THE SHARE","icon":"gauge","value":1,"sub":"ABOUT 1% OF CRYPTO VOLUME IS ILLICIT","narration":"Two analytics firms, Chainalysis and T R M Labs, estimate illicit activity at about one percent of total volume."},
+{"head":"THE CATCH","icon":"chartdown","big":"$154B+","sub":"ILLICIT FLOWS IN 2025, A RECORD","narration":"But one percent of a huge market is still a record. Chainalysis estimates about one hundred fifty-four billion dollars in twenty twenty-five.","dir":"up"},
+{"head":"THE TAKEAWAY","icon":"hook","hook":"SMALL SHARE. REAL RISK. STAY ALERT.","color":"green","narration":"So the myth is wrong, but the risk is real. Scams and stolen funds exist, so stay alert."},
+{"head":"ONE CRYPTO BASIC A DAY","icon":"outro","foot":"Reports as of Nov 29. Educational only. Not financial advice.","narration":"Follow for one crypto basic a day. Educational only. Not financial advice."}
+]
+}
