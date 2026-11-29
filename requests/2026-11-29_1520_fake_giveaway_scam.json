@@ -1,0 +1,14 @@
+{
+"title":"'Send Crypto, Get Double Back'? Why Giveaways Are Always a Scam",
+"caption":"Educational only. Not financial advice. The U.S. FTC reported that people lost over two million dollars in about seven months to impostors promising to multiply crypto (FTC, Fortune, Euronews, May 2021). Real giveaways never ask you to send coins first. AI-generated voice. Have you seen a giveaway like this? Educational only. Not financial advice.",
+"hashtags":"#crypto #cryptoscam #giveaway #scamalert #learncrypto",
+"publish":true,
+"scenes":[
+{"head":"SCAM ALERT","icon":"hook","hook":"SEND CRYPTO, GET DOUBLE BACK?","color":"red","narration":"Send crypto and get double back? Stop right there."},
+{"head":"THE TRICK","icon":"hook","hook":"A FAMOUS FACE. A FAKE PROMISE.","color":"yellow","narration":"Scammers copy famous faces and promise to multiply the coins you send. Once you send, the coins are gone."},
+{"head":"THE LOSSES","icon":"chartdown","big":"OVER $2 MILLION","sub":"LOST TO GIVEAWAY IMPOSTORS IN 7 MONTHS","narration":"The U S F T C reported that people lost over two million dollars in about seven months to this kind of scam.","dir":"down"},
+{"head":"RED FLAGS","icon":"checklist","items":["Send first, receive later","Pressure: act now","Celebrity in a random post"],"narration":"Three red flags. You must send first. You are told to hurry. A celebrity appears in a random post."},
+{"head":"THE FIX","icon":"hook","hook":"REAL GIVEAWAYS NEVER ASK YOU TO SEND COINS","color":"green","narration":"A real giveaway never asks you to send coins first. If it does, close it and report it."},
+{"head":"ONE CRYPTO BASIC A DAY","icon":"outro","foot":"Educational only. Not financial advice.","narration":"Follow for one crypto basic a day. Educational only. Not financial advice."}
+]
+}
