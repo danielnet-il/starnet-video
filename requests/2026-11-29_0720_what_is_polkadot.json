@@ -1,0 +1,14 @@
+{
+"title":"What Is Polkadot? The Blockchain That Connects Blockchains (30 Seconds)",
+"caption":"Educational only. Not financial advice. Polkadot is a network built so many separate blockchains can work side by side and share security. Sources: The Block and Polkadot docs. AI-generated voice. Which coin should we explain next? Educational only. Not financial advice.",
+"hashtags":"#crypto #polkadot #dot #learncrypto #cryptobasics",
+"publish":true,
+"scenes":[
+{"head":"COIN EXPLAINER","icon":"hook","hook":"WHAT IF BLOCKCHAINS COULD TALK TO EACH OTHER?","color":"yellow","narration":"What if blockchains could talk to each other?"},
+{"head":"THE IDEA","icon":"hook","hook":"ONE MAIN CHAIN. MANY CONNECTED CHAINS.","color":"cyan","narration":"Polkadot has a main chain, called the relay chain. Many smaller chains, called parachains, plug into it."},
+{"head":"HOW IT WORKS","icon":"hook","hook":"SHARED SECURITY FOR EVERY CHAIN","color":"cyan","narration":"Validators who lock up D O T secure the whole network. Connected chains share that security instead of building their own."},
+{"head":"THE LIMIT","icon":"checklist","items":["COMPLEX TO UNDERSTAND","ALL CHAINS NEED A SLOT","COMPETES WITH OTHERS"],"narration":"The limits: it is complex, projects must win a slot to connect, and many other networks compete for the same users."},
+{"head":"LEARN MORE","icon":"hook","hook":"READ THE DOCS BEFORE ANY COIN","color":"green","narration":"Whatever the coin, read how it works before you trust it."},
+{"head":"ONE CRYPTO BASIC A DAY","icon":"outro","foot":"Educational only. Not financial advice.","narration":"Follow for one crypto basic a day. Educational only. Not financial advice."}
+]
+}
