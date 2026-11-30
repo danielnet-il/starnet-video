@@ -1,0 +1,14 @@
+{
+"title":"What Is Bitcoin? Digital Money With a Hard Cap (30 Seconds)",
+"caption":"Educational only. Not financial advice. Per Kraken, CoinDesk and Blockstream guides: Bitcoin launched in 2009, has a fixed cap of twenty-one million coins, and adds a block about every ten minutes; The Block reports the April 2024 halving cut the reward to 3.125 coins. AI-generated voice. What do you want explained next? Educational only. Not financial advice.",
+"hashtags":"#bitcoin #crypto #learncrypto #cryptobasics #blockchain",
+"publish":true,
+"scenes":[
+{"head":"WHAT IS BITCOIN","icon":"hook","hook":"ONLY 21 MILLION BITCOIN WILL EVER EXIST","color":"yellow","narration":"Only twenty-one million bitcoin will ever exist. Here is why."},
+{"head":"THE IDEA","icon":"hook","hook":"MONEY WITH NO BANK IN THE MIDDLE","color":"cyan","narration":"Bitcoin launched in two thousand nine. People send value directly, and a public ledger records every transaction."},
+{"head":"HOW IT WORKS","icon":"hook","hook":"MINERS ADD A NEW BLOCK EVERY 10 MINUTES","color":"cyan","narration":"Computers called miners compete to add a new block about every ten minutes, using proof of work."},
+{"head":"THE LIMIT","icon":"hook","hook":"REWARDS HALVE, SO SUPPLY SLOWS DOWN","color":"yellow","narration":"New coins are created as a reward, and that reward halves about every four years. Last cut: April twenty twenty-four."},
+{"head":"THE CATCH","icon":"hook","hook":"IT IS VOLATILE. NEVER RISK RENT MONEY.","color":"green","narration":"Bitcoin's price can swing hard. Learn how it works first, and never use money you cannot afford to lose."},
+{"head":"ONE CRYPTO BASIC A DAY","icon":"outro","foot":"Reports as of Nov 30. Educational only. Not financial advice.","narration":"Follow for one crypto basic a day. Educational only. Not financial advice."}
+]
+}
