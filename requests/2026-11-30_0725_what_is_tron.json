@@ -1,0 +1,14 @@
+{
+"title":"What Is Tron? The Chain Where Millions Send Stablecoins (30 Seconds)",
+"caption":"Educational only. Not financial advice. Tron is a blockchain known for fast, cheap transfers, especially of stablecoins. Sources: Tron developer docs, Decrypt and Trezor Learn. AI-generated voice. Which coin should we explain next? Educational only. Not financial advice.",
+"hashtags":"#crypto #tron #trx #learncrypto #cryptobasics",
+"publish":true,
+"scenes":[
+{"head":"COIN EXPLAINER","icon":"hook","hook":"WHERE DO MANY STABLECOINS ACTUALLY MOVE?","color":"yellow","narration":"Where do many stablecoins actually move?"},
+{"head":"THE IDEA","icon":"hook","hook":"TRON: BUILT FOR FAST, CHEAP TRANSFERS","color":"cyan","narration":"Tron is a blockchain built for fast, low cost transfers. It is widely used to move stablecoins like U S D T."},
+{"head":"HOW IT WORKS","icon":"hook","hook":"A SMALL GROUP OF ELECTED VALIDATORS","color":"cyan","narration":"Holders of T R X vote for a small group of validators, called super representatives. They take turns creating a new block about every three seconds."},
+{"head":"THE LIMIT","icon":"checklist","items":["FEW VALIDATORS","LESS DECENTRALIZED","FEES VIA STAKING"],"narration":"The limits: only a few validators run the network, so critics say it is less decentralized than other chains."},
+{"head":"LEARN MORE","icon":"hook","hook":"CHECK WHO RUNS A NETWORK FIRST","color":"green","narration":"Whatever the coin, check who runs the network before you trust it."},
+{"head":"ONE CRYPTO BASIC A DAY","icon":"outro","foot":"Educational only. Not financial advice.","narration":"Follow for one crypto basic a day. Educational only. Not financial advice."}
+]
+}
