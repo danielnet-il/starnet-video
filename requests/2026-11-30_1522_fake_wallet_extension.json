@@ -1,0 +1,13 @@
+{
+"title":"Fake Wallet Extensions Are Stealing Seed Phrases",
+"caption":"Educational only. Not financial advice. Security firms like Malwarebytes and Bitdefender, plus Cointelegraph, report fake wallet browser extensions built to steal seed phrases. Install wallets only from the official website link, and never type your seed phrase into an extension or site. AI-generated voice. Which wallet tip do you use? Educational only. Not financial advice.",
+"hashtags":"#crypto #cryptosafety #seedphrase #learncrypto #scamalert",
+"publish":true,
+"scenes":[
+{"head":"SCAM ALERT","icon":"hook","hook":"THIS FAKE WALLET EMPTIES YOURS","color":"red","narration":"This fake wallet app can empty your real wallet."},
+{"head":"THE TRICK","icon":"hook","hook":"IT COPIES A REAL WALLET'S NAME AND LOOK","color":"yellow","narration":"Security firms report fake browser extensions copying real wallets, then asking you for your seed phrase."},
+{"head":"THE RULE","icon":"checklist","items":["OPEN THE OFFICIAL SITE","NEVER TYPE YOUR SEED PHRASE","CHECK THE PUBLISHER"],"narration":"Get wallets only from the official website. No real wallet needs your seed phrase typed into a page."},
+{"head":"TAKE ACTION","icon":"hook","hook":"CHECK YOUR EXTENSIONS TODAY","color":"green","narration":"Review your browser extensions today and remove anything you don't recognize."},
+{"head":"ONE CRYPTO BASIC A DAY","icon":"outro","foot":"Reports as of Nov 30. Educational only. Not financial advice.","narration":"Follow for one crypto basic a day. Educational only. Not financial advice."}
+]
+}
