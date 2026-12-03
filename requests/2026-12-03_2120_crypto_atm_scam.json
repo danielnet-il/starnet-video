@@ -1,0 +1,14 @@
+{
+"title":"Told to Pay at a Crypto ATM? Stop. It Is a Scam Pattern",
+"caption":"Educational only. Not financial advice. FTC and CFTC warn: callers posing as officials send victims to crypto ATMs with a QR code. CFTC cites FBI data: over $388M lost in 2025. AI-generated voice. Seen this? Educational only. Not financial advice.",
+"hashtags":"#crypto #cryptoscam #bitcoinatm #cryptosafety #learncrypto",
+"publish":false,
+"scenes":[
+{"head":"SCAM WARNING","icon":"hook","hook":"A CALLER SENDS YOU TO A CRYPTO ATM?","color":"red","narration":"Did a caller send you to a crypto A T M? Stop right now."},
+{"head":"THE TRICK","icon":"hook","hook":"THEY POSE AS OFFICIALS AND RUSH YOU","color":"yellow","narration":"The F T C and C F T C warn that scammers pose as government staff or support, and push you to withdraw cash."},
+{"head":"THE QR CODE","icon":"hook","hook":"SCAN THEIR CODE AND THE MONEY IS GONE","color":"red","narration":"They send a Q R code. Your cash buys crypto that goes straight to their wallet, and it cannot be reversed."},
+{"head":"RED FLAGS","icon":"checklist","items":["SURPRISE CALL","ACT RIGHT NOW","STAY ON THE LINE"],"narration":"Red flags: a surprise call, pressure to act right now, and orders to stay on the line."},
+{"head":"THE FIX","icon":"hook","hook":"HANG UP. CALL THE REAL NUMBER.","color":"green","narration":"Hang up. Contact the organization using a number you find yourself, and tell someone you trust."},
+{"head":"ONE CRYPTO BASIC A DAY","icon":"outro","foot":"Reports as of Dec 3. Educational only. Not financial advice.","narration":"Follow for one crypto basic a day. Educational only. Not financial advice."}
+]
+}
