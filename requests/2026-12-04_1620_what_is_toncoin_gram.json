@@ -1,0 +1,42 @@
+{
+ "title": "What Is Toncoin? The Telegram-Linked Coin Now Called Gram",
+ "caption": "Educational only. Not financial advice. Toncoin became Gram in June 2026 (Cointelegraph, AMBCrypto). AI-generated voice. Had you heard? Educational only. Not financial advice.",
+ "hashtags": "#crypto #toncoin #gram #telegram #learncrypto",
+ "publish": false,
+ "scenes": [
+  {
+   "head": "WHAT IS TONCOIN?",
+   "icon": "hook",
+   "hook": "TONCOIN HAS A NEW NAME: GRAM",
+   "color": "yellow",
+   "narration": "Toncoin has a new name. It is now called Gram."
+  },
+  {
+   "head": "WHAT IT DOES",
+   "icon": "hook",
+   "hook": "IT RUNS THE OPEN NETWORK",
+   "color": "cyan",
+   "narration": "It is the coin of The Open Network, a blockchain first designed by Telegram's founders. It pays transaction fees."
+  },
+  {
+   "head": "HOW IT WORKS",
+   "icon": "hook",
+   "hook": "VALIDATORS LOCK COINS TO SECURE IT",
+   "color": "cyan",
+   "narration": "It uses proof of stake. Validators lock up coins, check transactions, and earn rewards."
+  },
+  {
+   "head": "THE LIMITATION",
+   "icon": "hook",
+   "hook": "IT LEANS HEAVILY ON TELEGRAM",
+   "color": "red",
+   "narration": "One limitation: it depends heavily on Telegram, so that company's choices can matter a lot."
+  },
+  {
+   "head": "ONE COIN AT A TIME",
+   "icon": "outro",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
