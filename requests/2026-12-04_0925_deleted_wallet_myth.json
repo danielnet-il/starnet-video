@@ -1,0 +1,45 @@
+{
+ "title": "Deleted Your Wallet App? Your Crypto May Not Be Gone",
+ "caption": "Educational only. Not financial advice. Myth check: coins live on the blockchain, but access depends on your keys (Coinbase, Blockchain.com). AI-generated voice. Is your phrase backed up? Educational only. Not financial advice.",
+ "hashtags": "#crypto #cryptowallet #seedphrase #cryptosafety #learncrypto",
+ "publish": false,
+ "scenes": [
+  {
+   "head": "MYTH OR FACT?",
+   "icon": "hook",
+   "hook": "DELETE YOUR WALLET APP, LOSE YOUR COINS?",
+   "color": "yellow",
+   "narration": "Delete your wallet app, and are your coins gone?"
+  },
+  {
+   "head": "THE TRUTH",
+   "icon": "hook",
+   "hook": "YOUR COINS ARE NOT INSIDE THE APP",
+   "color": "cyan",
+   "narration": "Your coins are recorded on the blockchain. The app is how you reach them with your keys."
+  },
+  {
+   "head": "THE CATCH",
+   "icon": "hook",
+   "hook": "NO RECOVERY PHRASE? ACCESS MAY BE GONE",
+   "color": "red",
+   "narration": "With a self custody wallet, you may need your recovery phrase to get back in. Lose it, and access may be lost for good."
+  },
+  {
+   "head": "DO THIS FIRST",
+   "icon": "checklist",
+   "items": [
+    "WRITE THE PHRASE",
+    "KEEP IT OFFLINE",
+    "NEVER SHARE IT"
+   ],
+   "narration": "Before deleting anything, write the phrase down, keep it offline, and never share it with anyone."
+  },
+  {
+   "head": "ONE CRYPTO BASIC A DAY",
+   "icon": "outro",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
