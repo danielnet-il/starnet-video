@@ -1,0 +1,42 @@
+{
+ "title": "Paid to Click, Then Asked to Deposit Crypto? It's a Scam",
+ "caption": "Educational only. Not financial advice. Task scams (FTC, FBI IC3). AI-generated voice. Ever had that message? Educational only. Not financial advice.",
+ "hashtags": "#crypto #scamalert #jobscam #learncrypto",
+ "publish": false,
+ "scenes": [
+  {
+   "head": "JOB OFFER?",
+   "icon": "hook",
+   "hook": "PAY CRYPTO TO GET PAID? SCAM",
+   "color": "red",
+   "narration": "Pay crypto to get paid? That is a scam."
+  },
+  {
+   "head": "THE TRICK",
+   "icon": "hook",
+   "hook": "A STRANGER OFFERS EASY ONLINE TASKS",
+   "color": "yellow",
+   "narration": "A stranger messages you with easy online tasks. Your earnings appear to grow on their app."
+  },
+  {
+   "head": "THE TRAP",
+   "icon": "hook",
+   "hook": "DEPOSIT TO UNLOCK YOUR MONEY",
+   "color": "red",
+   "narration": "Then you must deposit crypto to unlock the money. The earnings are fake, and your deposit is gone."
+  },
+  {
+   "head": "THE FIX",
+   "icon": "hook",
+   "hook": "NEVER PAY AN EMPLOYER",
+   "color": "green",
+   "narration": "Never pay to get a job or your pay. Ignore the message, and report it."
+  },
+  {
+   "head": "STAY SAFE",
+   "icon": "outro",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
