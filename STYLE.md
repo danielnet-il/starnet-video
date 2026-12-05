@@ -17,3 +17,6 @@ Per day (3 videos):
 2. COIN EXPLAINER (rotating series, one coin each, never repeat a coin within 14 days): Bitcoin, Ethereum, Solana, XRP, BNB, Cardano, Dogecoin, Avalanche, Chainlink, Polkadot, Toncoin, Tron, Litecoin, Polygon... Cover: what it is, what problem it solves/what it is used for, how it works in one idea (who validates, how fast, fees), one real limitation. Use sources (project docs/foundation pages + 1 independent). Title pattern "WHAT IS <COIN> (IN 30 SECONDS)".
 3. SAFETY/EVERGREEN or MYTH-vs-FACT (as before).
 Always keep LEGAL.md: educational only, no investment advice, no price targets.
+
+## Review 2026-12-05
+STATS: views 210 (11-22) to 315 (12-05), 0 subscribers. Not judged: nothing has been published since Team 7 was deactivated on 2026-11-30, and per-video TikTok views are not available to the autopilot. No pivot. Next review after 14 days of publishing resumes.
