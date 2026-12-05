@@ -1,0 +1,13 @@
+{
+ "title": "You Copied the Right Wallet Address. Did You Paste It?",
+ "caption": "Educational only. Not financial advice. Clipper malware (McAfee Labs, Microsoft reports). AI-generated voice. Do you check after pasting? Educational only. Not financial advice.",
+ "hashtags": "#crypto #scamalert #cybersecurity #learncrypto",
+ "publish": false,
+ "scenes": [
+  {"head":"WAIT","icon":"hook","hook":"YOUR PASTE CAN SEND CRYPTO TO A THIEF","color":"red","narration":"Your paste can send crypto to a thief."},
+  {"head":"THE TRICK","icon":"hook","hook":"MALWARE WATCHES YOUR CLIPBOARD","color":"yellow","narration":"Some malware watches what you copy. Researchers at McAfee and Microsoft have described it."},
+  {"head":"THE SWAP","icon":"hook","hook":"THE ADDRESS CHANGES BEFORE YOU PASTE","color":"red","narration":"When it spots a wallet address, it swaps in the attacker's address before you paste."},
+  {"head":"THE FIX","icon":"hook","hook":"CHECK THE ADDRESS AFTER PASTING","color":"green","narration":"After pasting, compare the whole address with the original source. Remove browser extensions you do not trust."},
+  {"head":"STAY SAFE","icon":"outro","foot":"Educational only. Not financial advice.","narration":"Educational only. Not financial advice."}
+ ]
+}
