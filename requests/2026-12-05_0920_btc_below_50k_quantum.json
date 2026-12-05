@@ -1,0 +1,42 @@
+{
+ "title": "Why Did Bitcoin Fall Below $50,000? The Quantum Worry",
+ "caption": "Educational only. Not financial advice. Dec 4 news (Motley Fool, CoinMarketCap). AI-generated voice. Did you know what quantum risk means? Educational only. Not financial advice.",
+ "hashtags": "#crypto #bitcoin #cryptonews",
+ "publish": false,
+ "scenes": [
+  {
+   "head": "BITCOIN NEWS",
+   "icon": "hook",
+   "hook": "BITCOIN FELL BELOW $50,000. WHY?",
+   "color": "red",
+   "narration": "Bitcoin fell below fifty thousand dollars. Why?"
+  },
+  {
+   "head": "ONE WORRY",
+   "icon": "hook",
+   "hook": "FEAR OF FUTURE QUANTUM COMPUTERS",
+   "color": "yellow",
+   "narration": "Reports point to worry that future quantum computers could one day break crypto security."
+  },
+  {
+   "head": "MORE PRESSURE",
+   "icon": "hook",
+   "hook": "INVESTORS ARE AVOIDING RISK",
+   "color": "cyan",
+   "narration": "Reports also cite wider pressure. Investors are nervous, and many are pulling back from risky assets."
+  },
+  {
+   "head": "WHAT TO DO",
+   "icon": "hook",
+   "hook": "CHECK THE FACTS BEFORE YOU PANIC",
+   "color": "green",
+   "narration": "One report says there is no evidence of an imminent quantum threat. Check facts before you panic."
+  },
+  {
+   "head": "STAY INFORMED",
+   "icon": "outro",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
