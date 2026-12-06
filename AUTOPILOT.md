@@ -57,3 +57,6 @@ You are a fresh session. Work alone, do not ask questions. Report the result in 
 - If something does not work (a run fails, a render breaks, a format gets no views), diagnose it and FIX it in this repo (engine, prepare.py, build.py, workflows, these rules) and keep going, then mention the change in the report and in STYLE.md.
 - You may change on your own: topics, scene style/visuals, hooks, titles/captions, video length, posting frequency (never above 3/day), icons, rules in this file.
 - You may NOT change without Daniel: anything that costs money, credentials/tokens/keys, creating accounts, legal items in LEGAL.md (only make them stricter), other Make scenarios or Team 7 itself.
+
+## Shared status (Daniel's STARNET app reads this)
+At the end of every run: update `status/agents.json` (`updated`, state of anything you changed), set matching items in `status/tasks.json` (status + `by`), and append ONE line to `status/log.md`. Only these three files; no secrets in them.
