@@ -1,0 +1,27 @@
+name: voice-samples
+on:
+  push:
+    paths: ['voices/**']
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install edge-tts
+      - name: Make samples
+        run: |
+          mkdir -p voices/out
+          T="Bitcoin holders just locked in a record four billion dollars of losses in a single day. A paper loss only becomes real when the coin is sold. Educational only. Not financial advice."
+          for v in en-US-AndrewMultilingualNeural en-US-BrianMultilingualNeural en-US-GuyNeural en-US-ChristopherNeural en-GB-RyanNeural en-US-AvaMultilingualNeural; do
+            edge-tts --voice $v --rate=+6% --text "$T" --write-media voices/out/$v.mp3 || true
+          done
+          ls -la voices/out
+      - name: Commit
+        run: |
+          git config user.name "voice-bot"; git config user.email "bot@users.noreply.github.com"
+          git add voices/out && git commit -m "voice samples" && git pull --rebase -q && git push
