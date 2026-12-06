@@ -24,4 +24,4 @@ jobs:
       - name: Commit
         run: |
           git config user.name "voice-bot"; git config user.email "bot@users.noreply.github.com"
-          git add voices/out && git commit -m "voice samples" && git pull --rebase -q && git push
+          git add -f voices/out && git commit -m "voice samples" && git pull --rebase -q && git push
