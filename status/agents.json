@@ -1,10 +1,43 @@
 {
- "updated": "2026-12-06T15:40:00+02:00",
+ "updated": "2026-12-06T21:25:00+02:00",
  "agents": [
-  {"id":"autopilot","name":"Crypto Short autopilot (scheduled Claude task)","state":"on","schedule":"09:17, 15:17, 21:17 Asia/Jerusalem","does":"picks a trending topic via the Trends Team, writes request, GitHub renders video","cost":"free (Claude usage only)"},
-  {"id":"trends-team","name":"Trends Team (scout, collector, verifier)","state":"on","does":"finds and verifies trending crypto topics, reads trends/FEEDBACK.md","cost":"free"},
-  {"id":"health-check","name":"Daily pipeline health check","state":"on","schedule":"08:41","does":"writes health_report to Make datastore 230376","cost":"free"},
-  {"id":"team7-publish","name":"Team 7 publish (Make 7997171)","state":"off","does":"uploads to YouTube, TikTok, Telegram","cost":"7 Make credits per video","note":"off until Daniel approves"},
-  {"id":"make-old-scenarios","name":"All other Make scenarios","state":"off","does":"old flows (HeyGen/OpenAI), kept inactive","cost":"none while off"}
+  {
+   "id": "autopilot",
+   "name": "Crypto Short autopilot (scheduled Claude task)",
+   "state": "on",
+   "schedule": "09:17, 15:17, 21:17 Asia/Jerusalem",
+   "does": "picks a trending topic via the Trends Team, writes request, GitHub renders video",
+   "cost": "free (Claude usage only)"
+  },
+  {
+   "id": "trends-team",
+   "name": "Trends Team (scout, collector, verifier)",
+   "state": "on",
+   "does": "finds and verifies trending crypto topics, reads trends/FEEDBACK.md",
+   "cost": "free"
+  },
+  {
+   "id": "health-check",
+   "name": "Daily pipeline health check",
+   "state": "on",
+   "schedule": "08:41",
+   "does": "writes health_report to Make datastore 230376",
+   "cost": "free"
+  },
+  {
+   "id": "team7-publish",
+   "name": "Team 7 publish (Make 7997171)",
+   "state": "off",
+   "does": "uploads to YouTube, TikTok, Telegram",
+   "cost": "7 Make credits per video",
+   "note": "off until Daniel approves"
+  },
+  {
+   "id": "make-old-scenarios",
+   "name": "All other Make scenarios",
+   "state": "off",
+   "does": "old flows (HeyGen/OpenAI), kept inactive",
+   "cost": "none while off"
+  }
  ]
 }
