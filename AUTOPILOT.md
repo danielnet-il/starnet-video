@@ -60,3 +60,8 @@ You are a fresh session. Work alone, do not ask questions. Report the result in 
 
 ## Shared status (Daniel's STARNET app reads this)
 At the end of every run: update `status/agents.json` (`updated`, state of anything you changed), set matching items in `status/tasks.json` (status + `by`), and append ONE line to `status/log.md`. Only these three files; no secrets in them.
+
+## Weekly performance report (Sundays, first run; Daniel approved 2026-12-06)
+1. With the Make MCP read datastore 230376 records `yt_videos` and `tt_raw` (`data-store-records_list`; the output is big and gets saved to a file: extract each record's `value` with python; `yt_videos` value is JSON, `tt_raw` is text) and save them as /tmp/yt.json and /tmp/tt.txt.
+2. `python3 -I trends/perf.py /tmp/yt.json /tmp/tt.txt` writes `trends/PERFORMANCE.md`; commit it. SCOUT and VERIFIER read it first (it is advice, not a hard rule; below 15 matched videos it is only an indication).
+3. If the data is older than 7 days (the collectors 8209583 / 8662188 are inactive), say so in the report and do NOT activate them (costs Make credits, needs Daniel).

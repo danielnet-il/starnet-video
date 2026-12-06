@@ -20,3 +20,6 @@ Always keep LEGAL.md: educational only, no investment advice, no price targets.
 
 ## Review 2026-12-05
 STATS: views 210 (11-22) to 315 (12-05), 0 subscribers. Not judged: nothing has been published since Team 7 was deactivated on 2026-11-30, and per-video TikTok views are not available to the autopilot. No pivot. Next review after 14 days of publishing resumes.
+
+## Data note 2026-12-06 (from TikTok retention curves in Make datastore 230376 `tt_raw`)
+About 42% of viewers are still watching at second 1 and only about 15% at second 3 (45 posts). So the first 2 seconds decide everything: say the hook number/claim in the FIRST sentence, no intro words, scene 1 text visible instantly. Question-style titles had a higher median than statement titles in this (thin) sample; keep testing.

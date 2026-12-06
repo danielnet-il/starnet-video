@@ -2,10 +2,53 @@
  "updated": "2026-12-06T15:40:00+02:00",
  "rule": "Agents write here. The app matches by `match` (tag) and closes/opens its own tasks. status: open | done | blocked | needs_daniel",
  "tasks": [
-  {"id":"video-script","match":"auto:crypto-video-script","title":"Write crypto video script","status":"done","by":"autopilot","note":"automatic, every 3 hours"},
-  {"id":"video-tool","match":"auto:tiktok-video-tool","title":"Choose video creation tool for TikTok","status":"done","by":"autopilot","note":"GitHub render with neural voice, free"},
-  {"id":"activate-team7","match":"publish-on","title":"Approve turning Team 7 on (publishing)","status":"needs_daniel"},
-  {"id":"review-test-video","match":"trends-feedback","title":"Watch private test video and write feedback into trends/FEEDBACK.md","status":"needs_daniel"},
-  {"id":"update-docs","match":"project-docs","title":"Refresh Jarvis Make project docs","status":"open"}
+  {
+   "id": "video-script",
+   "match": "auto:crypto-video-script",
+   "title": "Write crypto video script",
+   "status": "done",
+   "by": "autopilot",
+   "note": "automatic, every 3 hours"
+  },
+  {
+   "id": "video-tool",
+   "match": "auto:tiktok-video-tool",
+   "title": "Choose video creation tool for TikTok",
+   "status": "done",
+   "by": "autopilot",
+   "note": "GitHub render with neural voice, free"
+  },
+  {
+   "id": "activate-team7",
+   "match": "publish-on",
+   "title": "Approve turning Team 7 on (publishing)",
+   "status": "needs_daniel"
+  },
+  {
+   "id": "review-test-video",
+   "match": "trends-feedback",
+   "title": "Watch private test video and write feedback into trends/FEEDBACK.md",
+   "status": "needs_daniel"
+  },
+  {
+   "id": "update-docs",
+   "match": "project-docs",
+   "title": "Refresh Jarvis Make project docs",
+   "status": "open"
+  },
+  {
+   "id": "refresh-collectors",
+   "match": "data-collectors",
+   "title": "Approve reactivating channel data collectors (8209583, 8662188) so per-video stats refresh (uses Make credits)",
+   "status": "needs_daniel"
+  },
+  {
+   "id": "weekly-performance",
+   "match": "auto:performance",
+   "title": "Weekly performance report (trends/PERFORMANCE.md)",
+   "status": "open",
+   "by": "autopilot",
+   "note": "first run Sunday; built 2026-12-06"
+  }
  ]
 }
