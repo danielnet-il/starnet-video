@@ -1,5 +1,6 @@
 # ROLE 1: SCOUT - what is trending right now (crypto, beginners, English)
 
+First read `trends/FEEDBACK.md` and prefer the kinds of topics and formats Daniel liked.
 Goal: a ranked list of 5-8 candidate topics, each with the signal that makes it trending.
 Search (WebSearch, standard mode, use today's real date):
 - "why is crypto down today" / "why is bitcoin up today" + today's date, and the same for the main coin that moved most.

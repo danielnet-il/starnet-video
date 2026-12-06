@@ -1,5 +1,6 @@
 # ROLE 3: VERIFIER - nothing goes to the autopilot without this check
 
+First read `trends/FEEDBACK.md`: every rule there is binding, REJECT anything that breaks one.
 For every collector block give a verdict APPROVED or REJECTED with the reason:
 1. Every fact has 2 different publishers, both dated within the last 24 h (news) or clearly from the current year (explainers). Wrong year = REJECT that fact.
 2. Numbers match across the sources; if they differ, use "about" or drop the number.

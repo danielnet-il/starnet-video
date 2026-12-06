@@ -1,0 +1,8 @@
+# DANIEL'S FEEDBACK (the team learns from this file)
+
+Rules for the team: read this file BEFORE every SCOUT / COLLECTOR / VERIFIER run. Every line is a standing rule from Daniel. The VERIFIER rejects a topic or outline that breaks a rule here, and the SCOUT scores topics Daniel liked higher.
+Each review: the video file name, what Daniel said, and the rule the team derives from it.
+
+| date | video | Daniel's feedback | rule learned |
+|------|-------|-------------------|--------------|
+| 2026-12-06 | 2026-12-06_1545_record_realized_losses (private test, not published) | (waiting for Daniel) | (to fill) |

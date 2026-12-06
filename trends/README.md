@@ -13,3 +13,5 @@ Hard rules for the whole team
 2. Facts follow AUTOPILOT.md: at least 2 different publishers. LEGAL.md applies. No price predictions, no buy/sell advice.
 3. Check the YEAR of every source. Search results mix old years with the current one (for example December 2025 items show up for a December 2026 query). A source from another year does not count.
 4. If nothing approved remains, fall back to the evergreen/safety/coin series in STYLE.md.
+
+5. Feedback loop: Daniel reviews private test videos (`publish: false`, never handed to Make). His comments go into `trends/FEEDBACK.md` as rules; all three roles read that file first.

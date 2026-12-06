@@ -1,0 +1,13 @@
+{
+ "title": "Bitcoin Holders Just Lost a Record $4 Billion in One Day",
+ "caption": "Glassnode data says bitcoin holders locked in a record $4 billion of losses on Dec 3. What does a realized loss mean? Educational only. Not financial advice. AI-generated voice. Did you know the difference between paper and real losses?",
+ "hashtags": "#crypto #bitcoin #learncrypto #cryptonews",
+ "publish": false,
+ "scenes": [
+  {"head":"RECORD","icon":"hook","hook":"HOLDERS LOST A RECORD $4 BILLION IN ONE DAY","color":"red","narration":"Bitcoin holders just locked in a record four billion dollars of losses in a single day."},
+  {"head":"THE NUMBER","icon":"chartdown","big":"$4 BILLION","sub":"REALIZED LOSSES ON DEC 3","narration":"Data firm Glassnode says that beat the old record of three point two billion dollars, set in June twenty twenty two."},
+  {"head":"WHAT IT MEANS","icon":"hook","hook":"REALIZED LOSS = SOLD BELOW WHAT THEY PAID","color":"yellow","narration":"A realized loss counts coins that were actually sold for less than the owner paid. It is not just a number on a screen."},
+  {"head":"PAPER VS REAL","icon":"hook","hook":"A PAPER LOSS ONLY BECOMES REAL WHEN YOU SELL","color":"green","narration":"A falling price is a loss on paper. It becomes a real loss only when the coin is sold. Analysts call heavy selling like this capitulation."},
+  {"head":"STAY INFORMED","icon":"outro","foot":"Reports as of Dec 6. Not financial advice.","narration":"Reports as of December sixth. Educational only. Not financial advice."}
+ ]
+}
