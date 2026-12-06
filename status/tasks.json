@@ -34,7 +34,8 @@
    "id": "update-docs",
    "match": "project-docs",
    "title": "Refresh Jarvis Make project docs",
-   "status": "open"
+   "status": "done",
+   "note": "claude/current-state.md written in the Project 2026-12-06"
   },
   {
    "id": "refresh-collectors",
