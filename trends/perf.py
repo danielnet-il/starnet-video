@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Per-video performance report -> trends/PERFORMANCE.md (free, no network).
-Usage: python3 trends/perf.py yt.json tt.txt
+Usage: python3 trends/perf.py yt.json tt.txt [out.md]
   yt.json = value of Make datastore 230376 record `yt_videos` (YouTube videos.list JSON)
   tt.txt  = value of record `tt_raw` (TikTok/Late post JSON objects)
 Joins each published video to requests/*.json by title, classifies it, ranks categories."""
@@ -39,6 +39,8 @@ def parse_tt(text):
         except Exception: i = j + 6; continue
         posts.append(o); i = k
     return posts
+
+OUT = sys.argv[3] if len(sys.argv) > 3 else 'trends/PERFORMANCE.md'
 
 def main(yt_path, tt_path):
     reqs = load_requests()
@@ -87,7 +89,7 @@ def main(yt_path, tt_path):
     ranking.sort(reverse=True)
     if ranking: lines.append('- Currently leading format by median views: **%s** (weak evidence if data is thin). Give it a +1 in SCOUT scoring, never exclude others.' % ranking[0][1])
     lines.append('- Keep testing one variable at a time (title type, hook length, format); log each in trends/LOG.csv.')
-    open('trends/PERFORMANCE.md', 'w').write('\n'.join(lines) + '\n')
+    open(OUT, 'w').write('\n'.join(lines) + '\n')
     print('\n'.join(lines))
 
 if __name__ == '__main__':

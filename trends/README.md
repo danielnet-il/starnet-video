@@ -14,4 +14,4 @@ Hard rules for the whole team
 3. Check the YEAR of every source. Search results mix old years with the current one (for example December 2025 items show up for a December 2026 query). A source from another year does not count.
 4. If nothing approved remains, fall back to the evergreen/safety/coin series in STYLE.md.
 
-5. Feedback loop: Daniel reviews private test videos (`publish: false`, never handed to Make). His comments go into `trends/FEEDBACK.md` as rules; all three roles read that file first.
+5. Feedback loop: Daniel reviews private test videos (`publish: false`, never handed to Make). His comments go into `/home/claude/starnet-private/FEEDBACK.md` (private repo danielnet-il/starnet-private) as rules; all three roles read that file first.
