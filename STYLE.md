@@ -23,3 +23,9 @@ STATS: views 210 (11-22) to 315 (12-05), 0 subscribers. Not judged: nothing has 
 
 ## Data note 2026-12-06 (from TikTok retention curves in Make datastore 230376 `tt_raw`)
 About 42% of viewers are still watching at second 1 and only about 15% at second 3 (45 posts). So the first 2 seconds decide everything: say the hook number/claim in the FIRST sentence, no intro words, scene 1 text visible instantly. Question-style titles had a higher median than statement titles in this (thin) sample; keep testing.
+
+## Growth rules added 2026-12-07 (Daniel: "implement improvements")
+1. Subscribe nudge: the last narration line before the outro says "Follow for one crypto lesson a day." (keep the legal disclaimer in the outro foot as before). 0 subscribers so far, nothing asked viewers to follow.
+2. Hook A/B: tag every video in trends/LOG.csv column `hook_type` with exactly one of: number / question / warning / myth. Alternate them across the day's videos so PERFORMANCE can compare hook types, not only topics.
+3. Never open with a greeting or channel name. First spoken words = the claim or the number.
+4. Series feel: when a topic fits, title it "<topic> in 30 seconds" or "Crypto Myth #<n>" so viewers recognise the channel.
