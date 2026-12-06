@@ -17,7 +17,7 @@ You are a fresh session. Work alone, do not ask questions. Report the result in 
 
 ## Steps
 1. `add_repo` danielnet-il/starnet-video with push access, clone it to /home/claude/starnet-video (follow the tool's instructions; one clone only), `git pull`.
-2. Research the topic (see rules). Today's date: use the real current date.
+2. TOPIC SELECTION = the Trends Team (see `trends/README.md`): first run of the day (or if `trends/latest.md` is older than 20 h) run SCOUT -> COLLECTOR -> VERIFIER, commit `trends/latest.md` together with the request push. Use the topic on the `PICK:` line. If `PICK: none` or the team failed, research a topic yourself by the rules below. Add a line to `trends/LOG.csv` for the video you make. Today's date: use the real current date.
 3. Write `requests/<YYYY-MM-DD>_<HHMM>_<slug>.json`:
 ```json
 {"title":"<=95 chars, curiosity but honest","caption":"1-2 sentences","hashtags":"#crypto #bitcoin #cryptonews","publish":true,
