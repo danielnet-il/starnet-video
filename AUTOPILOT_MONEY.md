@@ -14,3 +14,10 @@ Same procedure as AUTOPILOT.md (steps 1-7), with these differences. Read LEGAL.m
 - Topic source: the MONEY TRENDS TEAM in `trends/MONEY.md` (last 24 hours, VERIFIER approves). The evergreen list above is the fallback.
 - Make scenario 9022475 (Team 7B) exists but is INACTIVE. Keep `"publish": false` until Daniel says the money scenario may be activated. The hook URL is in the private repo (status/tasks.json, task channel-split); never write it in this public repo.
 - Voice: the channel voice is Brian Multilingual +6% (render workflow no longer forces another voice).
+
+## LIVE since 2026-12-07 (Daniel said yes: one video a day)
+- `"publish": true` is now allowed for money videos. Max ONE per day (Asia/Jerusalem date). Before anything else: `executions_list` scenario 9022475; if it has a SUCCESS execution since 00:00 today, do not publish; report and stop. Also stop if `organizations_get` 9290516 `isPaused` is true.
+- Hand-off = the temporary relay of AUTOPILOT.md step 6, but the URL is the money hook read from the PRIVATE repo file `status/hooks.json` (`money_publish_hook`; never copy it here). Then check `executions_list` 9022475: newest should be SUCCESS with 5 operations. Always deactivate and delete the relay.
+- Never touch scenario 9022475 or Team 7 (7997171) except reading executions.
+- Writing rule from the sync feature: the narration of a hook scene must say the same words that are on screen, in the same order (words appear as they are spoken). Scene 1 is shown whole from frame 0.
+- First published video: `requests/money_2026-12-07_0320_coffee_real_cost_v4.json`.
