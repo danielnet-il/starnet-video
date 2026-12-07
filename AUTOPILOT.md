@@ -1,6 +1,6 @@
 # AUTOPILOT: make and publish ONE crypto news Short (run by a scheduled Claude session)
 
-Owner: Daniel. Goal: one English 9:16 explainer Short every 3 hours for beginners (YouTube Shorts + TikTok + Telegram).
+Owner: Daniel. Goal: ONE English 9:16 explainer Short per day (Leo, 2026-12-07; scheduled 15:17 Asia/Jerusalem) for beginners (YouTube Shorts + TikTok + Telegram).
 You are a fresh session. Work alone, do not ask questions. Report the result in your final message (Hebrew, 3 lines).
 
 ## Hard rules
@@ -13,7 +13,7 @@ You are a fresh session. Work alone, do not ask questions. Report the result in 
 
 - Obey LEGAL.md (disclaimer on every video, AI label, no licensed music/brands).
 
-- STYLE: follow STYLE.md (hook-first v2 + content mix v2.1: news / coin explainer / safety) for every video. Max 3 videos/day. Check the already-published titles in requests/ so you do not repeat a coin or topic.
+- STYLE: follow STYLE.md (hook-first v2 + content mix v2.1: news / coin explainer / safety) for every video. Max 1 video/day. GATE: before anything else, executions_list for Team 7 (7997171); if a SUCCESS execution exists since 00:00 today (Asia/Jerusalem), do NOT publish another one, report and stop. Check the already-published titles in requests/ so you do not repeat a coin or topic.
 
 ## Steps
 0. PRIVATE REPO: also `add_repo` danielnet-il/starnet-private (push access) and clone it to /home/claude/starnet-private (one clone). It holds Daniel's `FEEDBACK.md` (rules), `PERFORMANCE.md` and `status/`. If you cannot get it, continue without it and say so in the report; never copy its content into the public repo.
