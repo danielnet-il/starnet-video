@@ -40,7 +40,7 @@ jobs:
           REQ: ${{ steps.req.outputs.file }}
         run: |
           PAYLOAD="$(cat "$REQ")" EXAMPLE=x python3 prepare.py
-          mkdir -p out && EDGE_VOICE=en-US-AndrewNeural python3 build.py job.json out/v.mp4
+          mkdir -p out && python3 build.py job.json out/v.mp4
       - name: Commit video
         if: steps.req.outputs.file != ''
         env:
