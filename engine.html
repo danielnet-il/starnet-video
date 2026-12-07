@@ -463,11 +463,12 @@ const SCx = {
     ctx.save(); ctx.font = '900 100px Inter, sans-serif'; const widest = Math.max(...lines.map(l => ctx.measureText(l).width)); ctx.restore();
     const size = Math.min(lines.length > 3 ? 64 : 76, Math.floor(480 / widest * 100)), lh = size * 1.12, y0 = 430 - (lines.length - 1) * lh / 2;
     let idx = 0;
+    const nW = lines.reduce((a, l) => a + l.split(' ').length, 0), stag = Math.min(.45, Math.max(.15, (s._voice || 2) * .6 / Math.max(1, nW))); // words appear spread over the spoken line
     lines.forEach((l, li) => {
       const words = l.split(' '); const widths = words.map(w => { ctx.save(); ctx.font = `900 ${size}px Inter, sans-serif`; const m = ctx.measureText(w + ' ').width; ctx.restore(); return m; });
       const total = widths.reduce((a, b) => a + b, 0); let x = W / 2 - total / 2;
       words.forEach((w, wi) => {
-        const k = eo(prog(lt, idx * (s.first ? 0 : .22), .28)); idx++;
+        const k = eo(prog(lt, idx * (s.first ? 0 : stag), .28)); idx++;
         const accent = li === lines.length - 1;
         ctx.save(); ctx.translate(x + widths[wi] / 2, y0 + li * lh); ctx.scale(1 + .35 * (1 - k), 1 + .35 * (1 - k));
         T(w, 0, 0, size, { weight: 900, a: k, color: accent ? col : '255,255,255' }); ctx.restore();

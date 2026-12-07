@@ -10,9 +10,9 @@ TOOLS = os.path.join(HERE, 'tools')
 PIPER_URL = 'https://github.com/rhasspy/piper/releases/download/2023.11.14-2/piper_linux_x86_64.tar.gz'
 VOICE_URL = 'https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-en-us-lessac-medium.tar.gz'
 TD = 1.0          # must match engine.html
-LEAD = 0.15       # narration starts this long after the scene starts
-MIN_SCENE = 3.0
-TAIL = 0.25
+LEAD = -0.25      # narration starts slightly BEFORE the scene's nominal start, as its text begins to appear (sync, 2026-12-07)
+MIN_SCENE = 2.6
+TAIL = 0.45
 
 def sh(*a, **k): return subprocess.run(a, check=True, **k)
 
@@ -50,7 +50,7 @@ def main(src, dst):
         if edge:
             mp3 = os.path.join(tmp, f'l{i}.mp3')
             for attempt in range(4):
-                r = subprocess.run([edge, '--voice', os.environ.get('EDGE_VOICE', 'en-US-BrianMultilingualNeural'), '--rate=' + os.environ.get('EDGE_RATE', '+6%'), '--file', txt, '--write-media', mp3], capture_output=True, text=True)
+                r = subprocess.run([edge, '--voice', os.environ.get('EDGE_VOICE', 'en-US-BrianMultilingualNeural'), '--rate=' + os.environ.get('EDGE_RATE', '+12%'), '--file', txt, '--write-media', mp3], capture_output=True, text=True)
                 if r.returncode == 0 and os.path.exists(mp3) and os.path.getsize(mp3) > 1000: done = True; break
                 print('edge-tts failed (attempt %d): %s' % (attempt + 1, (r.stderr or r.stdout)[-300:]), flush=True)
                 import time; time.sleep(4 * (attempt + 1))
@@ -68,7 +68,7 @@ def main(src, dst):
     # 3) audio mix
     ins, fl = [], []
     for i, s in enumerate(scenes):
-        ms = int((s['start'] + LEAD) * 1000); ins += ['-i', os.path.join(tmp, f'l{i}.wav')]; fl.append(f'[{i}:a]adelay={ms}|{ms}[a{i}]')
+        ms = max(0, int((s['start'] + LEAD) * 1000)); ins += ['-i', os.path.join(tmp, f'l{i}.wav')]; fl.append(f'[{i}:a]adelay={ms}|{ms}[a{i}]')
     mix = ''.join(f'[a{i}]' for i in range(len(scenes)))
     fc = ';'.join(fl) + f';{mix}amix=inputs={len(scenes)}:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,apad=pad_dur=1[out]'
     voice_wav = os.path.join(tmp, 'voice.wav')
