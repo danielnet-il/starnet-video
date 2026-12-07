@@ -1,0 +1,9 @@
+{"title":"You Clicked Buy at One Price. Why Did You Pay More?","caption":"Educational only. Not financial advice. Slippage explained (Kraken Learn, Chainlink, Nasdaq), Dec 7. AI-generated voice. Ever paid more than you expected? Educational only. Not financial advice.","hashtags":"#crypto #learncrypto #slippage #cryptobasics","publish":true,
+"scenes":[
+{"head":"SLIPPAGE","icon":"hook","hook":"YOU CLICKED BUY AT ONE PRICE. YOU PAID MORE.","color":"yellow","narration":"You clicked buy at one price, but paid more. Why?"},
+{"head":"WHAT IT IS","icon":"hook","hook":"SLIPPAGE = EXPECTED PRICE VS REAL PRICE","color":"cyan","narration":"It is called slippage: the gap between the price you expected and the price your trade actually got."},
+{"head":"WHY IT HAPPENS","icon":"hook","hook":"PRICES MOVE OR NOT ENOUGH SELLERS","color":"red","narration":"It happens when prices move fast, or when too few people are trading that coin, so your order eats through the available offers."},
+{"head":"HOW TO LIMIT IT","icon":"hook","hook":"SET A MAX PRICE FIRST","color":"green","narration":"Many platforms let you set a limit price or a slippage cap, so a trade will not run above the number you chose."},
+{"head":"FOLLOW","icon":"hook","hook":"ONE CRYPTO LESSON A DAY","color":"yellow","narration":"Follow for one crypto lesson a day."},
+{"head":"STAY INFORMED","icon":"outro","foot":"Educational only. Not financial advice.","narration":"Educational only. Not financial advice."}
+]}
