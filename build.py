@@ -86,7 +86,7 @@ def main(src, dst):
     with ThreadPoolExecutor(len(jobs)) as ex: list(ex.map(run, jobs))
     # 5) encode
     sh('ffmpeg', '-v', 'error', '-y', '-framerate', str(fps), '-i', os.path.join(frames, 'f%05d.png'), '-i', voice_wav,
-       '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '23', '-preset', 'medium', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', dst)
+       '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-profile:v', 'high', '-crf', '14', '-preset', 'slow', '-x264-params', 'aq-mode=3:aq-strength=1.0:deblock=-1,-1', '-maxrate', '14M', '-bufsize', '28M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', dst)  # quality: higher bitrate + correct bt709 colour tags (2026-12-07, Daniel: TikTok quality not good)
     shutil.rmtree(tmp, ignore_errors=True)
     print(f'built {dst} ({total:.1f}s, {nframes} frames)')
 
