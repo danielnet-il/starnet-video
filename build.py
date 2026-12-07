@@ -59,6 +59,12 @@ def main(src, dst):
             if piper is None: piper, voice = ensure_tools(); print('FALLBACK to Piper voice', flush=True)
             sh(piper, '--model', voice, '--sentence_silence', '0.25', '--output_file', wav, stdin=open(txt), stderr=subprocess.DEVNULL)
         s['_voice'] = duration(wav)
+        if i > 0 and s.get('icon') == 'hook' and s.get('hook'):
+            try:
+                import sync
+                s['_cues'] = sync.hook_cues(s['hook'], s['narration'], wav); s['_vlt'] = TD / 2 + LEAD
+                print('sync cues scene %d: %s' % (i, s['_cues']), flush=True)
+            except Exception as ex: print('sync failed (falling back to fixed stagger):', ex, flush=True)
     # 2) timings from the audio
     t = 0.0
     for s in scenes:

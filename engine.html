@@ -468,7 +468,7 @@ const SCx = {
       const words = l.split(' '); const widths = words.map(w => { ctx.save(); ctx.font = `900 ${size}px Inter, sans-serif`; const m = ctx.measureText(w + ' ').width; ctx.restore(); return m; });
       const total = widths.reduce((a, b) => a + b, 0); let x = W / 2 - total / 2;
       words.forEach((w, wi) => {
-        const k = eo(prog(lt, idx * (s.first ? 0 : stag), .28)); idx++;
+        const cue = (s._cues && !s.first) ? s._cues[idx] : null, st0 = cue != null ? (s._vlt + cue - .1) : idx * (s.first ? 0 : stag); const k = eo(prog(lt, st0, .28)); idx++;
         const accent = li === lines.length - 1;
         ctx.save(); ctx.translate(x + widths[wi] / 2, y0 + li * lh); ctx.scale(1 + .35 * (1 - k), 1 + .35 * (1 - k));
         T(w, 0, 0, size, { weight: 900, a: k, color: accent ? col : '255,255,255' }); ctx.restore();
