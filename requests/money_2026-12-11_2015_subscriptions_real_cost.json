@@ -1,0 +1,19 @@
+{
+ "title": "3 Forgotten Subscriptions Cost $432 a Year",
+ "caption": "Educational only. Not financial advice. Three subscriptions at $12 a month is $36 a month, $432 a year, $4,320 in ten years, assuming the price stays the same and you never cancel. How many do you pay for? AI-generated voice.",
+ "hashtags": "#money #personalfinance #budgeting #subscriptions",
+ "publish": true,
+ "scenes": [
+  {"head": "REAL COST", "icon": "hook", "hook": "3 FORGOTTEN SUBSCRIPTIONS COST YOU $432 A YEAR", "color": "yellow",
+   "narration": "Three forgotten subscriptions cost you four hundred thirty two dollars a year."},
+  {"head": "THE MATH", "icon": "hook", "hook": "$12 x 3 x 12 MONTHS = $432", "color": "cyan",
+   "narration": "Here is the math. Twelve dollars, times three, times twelve months, equals four hundred thirty two dollars."},
+  {"head": "EVERY MONTH", "icon": "hook", "hook": "THAT IS $36 A MONTH, EVERY MONTH", "color": "cyan",
+   "narration": "That is thirty six dollars a month, every month."},
+  {"head": "TEN YEARS", "icon": "hook", "hook": "IN 10 YEARS, THAT IS $4,320", "color": "red",
+   "narration": "In ten years, that is four thousand three hundred twenty dollars, at the same price."},
+  {"head": "YOUR CHOICE", "icon": "hook", "hook": "CHECK YOUR STATEMENT, THEN CHOOSE", "color": "green",
+   "narration": "Check your statement, then choose. Same price, never cancelled. Follow for one real cost a day."},
+  {"head": "REAL COST", "icon": "outro", "sym": "$", "foot": "Educational only. Not financial advice.", "narration": "Educational only. Not financial advice."}
+ ]
+}
