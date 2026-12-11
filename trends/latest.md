@@ -1,19 +1,14 @@
-# Trends run 2026-12-06 (test run for Daniel's review, nothing published)
+# Trends run 2026-12-11 (one session, evergreen pick; video held, not published)
 
 ## SCOUT
-1. Record $4B realized losses (Glassnode) on Dec 3 - beginner question "what is a realized loss / capitulation" - score 5 - hook: 1 number that shocks. Sources: cryptoslate, cryptonomist (Dec 4), cryptonews.net (Dec 4-5).
-2. BTC below $50k first time since Aug 2024 - already covered by requests/2026-12-05_0920_btc_below_50k_quantum.json - score 2 (repeat).
-3. Quantum fear selloff (NSA post-quantum call) - covered Dec 5 - score 2.
-4. Liquidations over $1B - "what is a liquidation" - score 4 (numbers differ between sources: $1B vs $2B).
-Format signal: "one big number + one plain definition" hooks; wrong-year (2025) "Why is crypto down today" pages ignored.
+Team 7 is off, so a news item would be stale before it could be published. Evergreen safety topics only.
+1. Sending crypto on the wrong network - beginner mistake, not covered in requests/ - hook type: warning.
 
-## COLLECTOR (top: topic 1)
-- Glassnode: holders realized $4B losses on Thursday Dec 3 2026, 25% above the $3.2B peak of June 2022 (cryptoslate, cryptonomist).
-- Realized loss = coins sold below what holders paid (cryptonews.net).
-- The Block quotes Glassnode calling Thursday the largest capitulation day ever (conflict note: one Block figure had a typo, not used).
-- Outline: hook number -> record vs 2022 -> definition -> paper vs real loss -> outro.
+## COLLECTOR
+- Wrong network: the receiver may never credit the funds; they can be permanently lost (coinjar.com/learn, updated 2026-02-09; trezor.io guides, 2026 footer).
+- Recovery depends on the provider, may charge a fee, not guaranteed (coinjar only, so worded as "sometimes").
+- Prevention: match networks, send a small test and wait for it (both).
 
 ## VERIFIER
-Topic 1: APPROVED. Facts with 2+ publishers within 48 h of the current year: $4B, record vs $3.2B June 2022, definition. Left out: BTC price level (sources differ: $49k vs $51k), liquidation totals ($1B vs $2B), jobs report direction (sources conflict), any price outlook.
-Topic 4: REJECTED for now (totals conflict).
-PICK: Record $4B realized losses
+Topic 1: APPROVED (evergreen, current-year sources, no repeat). Private FEEDBACK.md / PERFORMANCE.md were not available this run.
+PICK: Wrong-network transfers
