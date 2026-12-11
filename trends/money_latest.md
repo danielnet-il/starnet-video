@@ -1,11 +1,10 @@
-# MONEY TRENDS - run 2026-12-07 (first test run, Asia/Jerusalem 02:30)
+# MONEY TRENDS - run 2026-12-11 (Asia/Jerusalem 20:10)
 
 ## SCOUT
-Searched "personal finance news today", "what is trending money TikTok this week" with the real date. Result: nearly every hit was from December 2025 or from September 2026 listicles. No finance item confirmed within the last 24 hours by 2 publishers. Seasonal signal only: December = holiday spending, subscription and everyday-cost stories. Recurring viral themes: loud budgeting, no-spend challenges, cost-of-living (these are formats, not news).
+Searches: US CPI November 2026 (released Dec 10), personal finance / subscriptions / groceries trends December 2026. Candidates: (1) CPI November headline, (2) streaming/subscription bills rising, (3) holiday spending, (4) grocery prices, (5) BNPL for groceries.
 
 ## COLLECTOR / VERIFIER
-Nothing time-sensitive approved (VERIFIER rule: year must match, 2 publishers, no predictions). Fallback used: fixed-math angle that needs no outside number.
-APPROVED: "$6 coffee, 5 workdays, 52 weeks = $1,560 a year; $15,600 in 10 years at the same price" (pure arithmetic, assumptions stated in the video). Checked by computation: 6 x 5 x 52 = 1560; x 10 = 15600.
-
-## LESSON FOR THE TEAM
-Finance news moves slowly (monthly data releases), so "last 24 hours" will usually produce fixed-math or seasonal topics, with real news only when an official release lands (CPI, rate decision). Standard search mixes years: always check the date.
+- CPI November: result snippets disagree on the headline figure (3.7% vs 2.7% in different publishers). REJECTED (conflicting numbers, rule: discard instead of choosing).
+- Streaming/subscription price rises, holiday spending, grocery, BNPL: single-publisher or listicle sources, no official number. REJECTED.
+- APPROVED fallback: fixed-math "forgotten subscriptions" angle, pure arithmetic with stated assumptions (price stays the same, never cancelled). Not used in the last 14 days. Checked by code: 12 x 3 x 12 = 432; 12 x 3 = 36 per month; 432 x 10 = 4,320.
+PICK: 3 forgotten subscriptions at $12 = $432 a year, $4,320 in 10 years.
