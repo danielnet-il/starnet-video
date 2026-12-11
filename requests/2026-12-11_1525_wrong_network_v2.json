@@ -1,0 +1,9 @@
+{"title":"Right Address, Wrong Network: Where Did Your Crypto Go?","caption":"Educational only. Not financial advice. Wrong-network transfers explained (CoinJar, Trezor guides). AI-generated voice. Do you send a test first? Educational only. Not financial advice.","hashtags":"#crypto #learncrypto #cryptosafety #cryptobasics","publish":false,
+"scenes":[
+{"head":"WRONG NETWORK","icon":"hook","hook":"RIGHT ADDRESS. WRONG NETWORK.","color":"red","narration":"Right address. Wrong network. Your crypto may be gone."},
+{"head":"WHAT HAPPENS","icon":"hook","hook":"THE RECEIVER MAY NEVER CREDIT IT","color":"yellow","narration":"Some coins move on several networks. Pick one the receiver does not support, and the money may never show up."},
+{"head":"CAN YOU GET IT BACK","icon":"hook","hook":"SOMETIMES. NEVER GUARANTEED.","color":"cyan","narration":"Sometimes it can be recovered, but it can cost a fee, and sometimes it is lost for good."},
+{"head":"BEFORE YOU SEND","icon":"checklist","items":["MATCH THE NETWORK","SEND A SMALL TEST","WAIT FOR IT TO ARRIVE"],"narration":"So match the network on both sides, send a small test first, and wait until it arrives."},
+{"head":"FOLLOW","icon":"hook","hook":"ONE CRYPTO LESSON A DAY","color":"green","narration":"Follow for one crypto lesson a day."},
+{"head":"STAY INFORMED","icon":"outro","foot":"Educational only. Not financial advice.","narration":"Educational only. Not financial advice."}
+]}
