@@ -29,3 +29,6 @@ About 42% of viewers are still watching at second 1 and only about 15% at second
 2. Hook A/B: tag every video in trends/LOG.csv column `hook_type` with exactly one of: number / question / warning / myth. Alternate them across the day's videos so PERFORMANCE can compare hook types, not only topics.
 3. Never open with a greeting or channel name. First spoken words = the claim or the number.
 4. Series feel: when a topic fits, title it "<topic> in 30 seconds" or "Crypto Myth #<n>" so viewers recognise the channel.
+
+## Fix note 2026-12-11
+Hook text shows at most 4 lines of about 13 characters (engine.html); anything beyond is cut off silently. Count lines before pushing. The first wrong_network render lost "MONEY GONE?"; use the _v2 file.
