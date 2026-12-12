@@ -1,0 +1,51 @@
+{
+ "title": "What Does a $2,000 Holiday Card Balance Really Cost?",
+ "caption": "Educational only. Not financial advice. Illustration: $2,000 at about 22% APR, fixed payment, no new purchases. $50 a month: 73 months, $1,638 interest. $100: 26 months, $514. Rate source: Federal Reserve G.19, Q3 2026. Do you know your card's rate? AI-generated voice.",
+ "hashtags": "#money #personalfinance #creditcard #budgeting",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "A HOLIDAY BALANCE CAN COST $1,638 EXTRA",
+   "color": "yellow",
+   "narration": "A holiday balance can cost one thousand six hundred thirty eight dollars extra."
+  },
+  {
+   "head": "THE EXAMPLE",
+   "icon": "hook",
+   "hook": "$2,000 AT 22% APR, $50 A MONTH: 73 MONTHS",
+   "color": "cyan",
+   "narration": "Two thousand dollars at twenty two percent A P R, fifty dollars a month: seventy three months.",
+   "sub": "Illustration: no new purchases"
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "MONTH 1: $36.67 OF YOUR $50 IS INTEREST",
+   "color": "red",
+   "narration": "Month one: thirty six dollars sixty seven cents of your fifty dollars is interest."
+  },
+  {
+   "head": "COMPARE",
+   "icon": "hook",
+   "hook": "AT $100 A MONTH: 26 MONTHS, $514 INTEREST",
+   "color": "green",
+   "narration": "At one hundred dollars a month: twenty six months, five hundred fourteen dollars interest."
+  },
+  {
+   "head": "YOUR CHOICE",
+   "icon": "hook",
+   "hook": "CHECK YOUR RATE. FOLLOW FOR ONE REAL COST A DAY",
+   "color": "yellow",
+   "narration": "Check your rate. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
