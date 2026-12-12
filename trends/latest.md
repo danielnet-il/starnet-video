@@ -1,14 +1,13 @@
-# Trends run 2026-12-11 (one session, evergreen pick; video held, not published)
+# Trends run 2026-12-12 (one session, evergreen pick; video held, not published)
 
 ## SCOUT
-Team 7 is off, so a news item would be stale before it could be published. Evergreen safety topics only.
-1. Sending crypto on the wrong network - beginner mistake, not covered in requests/ - hook type: warning.
+Team 7 is off, so news would be stale before it could be published. Evergreen safety topics only.
+1. Deepfake celebrity crypto endorsements - not covered in requests/ - hook type: question.
 
 ## COLLECTOR
-- Wrong network: the receiver may never credit the funds; they can be permanently lost (coinjar.com/learn, updated 2026-02-09; trezor.io guides, 2026 footer).
-- Recovery depends on the provider, may charge a fee, not guaranteed (coinjar only, so worded as "sometimes").
-- Prevention: match networks, send a small test and wait for it (both).
+- AI-generated video/voice of famous people used to promote crypto scams; urgency is a red flag; check verified accounts and credible news (ledgerapp.app/blog, 2026-04-16).
+- SEC advice: never decide based solely on a celebrity endorsement; AI-generated voice used in a recent crypto endorsement fraud (TheStreet via Yahoo Finance, 2026-11-24).
 
 ## VERIFIER
-Topic 1: APPROVED (evergreen, current-year sources, no repeat). Private FEEDBACK.md / PERFORMANCE.md were not available this run.
-PICK: Wrong-network transfers
+Topic 1: APPROVED (current-year sources, 2 publishers, no repeat). Private FEEDBACK.md / PERFORMANCE.md were not available this run.
+PICK: Deepfake celebrity endorsements
