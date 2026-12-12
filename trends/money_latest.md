@@ -1,10 +1,14 @@
-# MONEY TRENDS - run 2026-12-11 (Asia/Jerusalem 20:10)
+# MONEY TRENDS - run 2026-12-12 (Asia/Jerusalem 20:10)
 
 ## SCOUT
-Searches: US CPI November 2026 (released Dec 10), personal finance / subscriptions / groceries trends December 2026. Candidates: (1) CPI November headline, (2) streaming/subscription bills rising, (3) holiday spending, (4) grocery prices, (5) BNPL for groceries.
+Searches: US CPI November, Fed Dec 9 decision, credit card APR December 2026, holiday personal finance this week. Candidates: (1) holiday card balances, (2) Fed rate hike effect on card debt, (3) CPI November, (4) holiday spending plans, (5) holiday entertainment budgets. Coffee and subscriptions excluded (used in the last 14 days).
 
-## COLLECTOR / VERIFIER
-- CPI November: result snippets disagree on the headline figure (3.7% vs 2.7% in different publishers). REJECTED (conflicting numbers, rule: discard instead of choosing).
-- Streaming/subscription price rises, holiday spending, grocery, BNPL: single-publisher or listicle sources, no official number. REJECTED.
-- APPROVED fallback: fixed-math "forgotten subscriptions" angle, pure arithmetic with stated assumptions (price stays the same, never cancelled). Not used in the last 14 days. Checked by code: 12 x 3 x 12 = 432; 12 x 3 = 36 per month; 432 x 10 = 4,320.
-PICK: 3 forgotten subscriptions at $12 = $432 a year, $4,320 in 10 years.
+## COLLECTOR
+- Federal Reserve G.19 (released 2026-12-07): APR on card accounts assessed interest 22.36% (latest quarterly value, Q3 2026). https://www.federalreserve.gov/releases/g19/current/
+- Second publisher: https://www.lendingtree.com/credit-cards/study/average-credit-card-interest-rate-in-america/
+- Timely: https://www.atlantanewsfirst.com/2026/12/11/dont-let-holiday-shopping-debt-follow-you-into-new-year/
+- Arithmetic (code): $2,000, 22% APR, monthly interest = balance x APR / 12, no new purchases. $50/month: 73 months, $1,637.83 interest, first month $36.67. $100/month: 26 months, $514.31.
+
+## VERIFIER
+APPROVED (independent sub-agent, figures and arithmetic rechecked). Conditions applied: rounded 22% labelled as an illustration, no "pay X" instruction, $50 not called a minimum, source named in caption.
+PICK: A $2,000 holiday card balance at about 22% APR, $50 a month = $1,638 interest.
