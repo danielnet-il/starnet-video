@@ -32,3 +32,6 @@ About 42% of viewers are still watching at second 1 and only about 15% at second
 
 ## Fix note 2026-12-11
 Hook text shows at most 4 lines of about 13 characters (engine.html); anything beyond is cut off silently. Count lines before pushing. The first wrong_network render lost "MONEY GONE?"; use the _v2 file.
+
+## Fix note 2026-12-12
+Hook words appear only when the narrator says them (word sync). Start each scene's narration with words from its hook, or the screen stays empty for seconds.
