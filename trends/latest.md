@@ -1,13 +1,13 @@
-# Trends run 2026-12-12 (one session, evergreen pick; video held, not published)
+# Trends run 2026-12-13 (one session, evergreen pick; video held, not published)
 
 ## SCOUT
 Team 7 is off, so news would be stale before it could be published. Evergreen safety topics only.
-1. Deepfake celebrity crypto endorsements - not covered in requests/ - hook type: question.
+1. Crypto ATM (Bitcoin ATM) caller scams - not covered in requests/ - hook type: warning.
 
 ## COLLECTOR
-- AI-generated video/voice of famous people used to promote crypto scams; urgency is a red flag; check verified accounts and credible news (ledgerapp.app/blog, 2026-04-16).
-- SEC advice: never decide based solely on a celebrity endorsement; AI-generated voice used in a recent crypto endorsement fraud (TheStreet via Yahoo Finance, 2026-11-24).
+- FBI IC3 2025 data: more than 13,400 crypto kiosk complaints, losses over $388 million (Help Net Security, 2026-05-20; BleepingComputer, 2026-05-19).
+- FBI advice: do not follow instructions from unknown people to scan QR codes or pay at a kiosk; verify through official contacts.
 
 ## VERIFIER
 Topic 1: APPROVED (current-year sources, 2 publishers, no repeat). Private FEEDBACK.md / PERFORMANCE.md were not available this run.
-PICK: Deepfake celebrity endorsements
+PICK: Bitcoin ATM caller scams
