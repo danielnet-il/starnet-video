@@ -1,0 +1,53 @@
+{
+ "title": "3.7% Inflation: What Does It Add to a $3,000 Budget?",
+ "caption": "Educational only. Not financial advice. Illustration: a budget of $3,000 a month a year ago, prices up 3.7% (US average, 12 months to Nov 2026, source: BLS CPI) = $111 more a month, $1,332 over 12 months at today's prices. Your rate may differ. What rose most for you? AI-generated voice.",
+ "hashtags": "#money #personalfinance #inflation #budgeting",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "EXAMPLE: SAME STUFF, $1,332 MORE A YEAR",
+   "color": "yellow",
+   "narration": "Example: same stuff, one thousand three hundred thirty two dollars more a year.",
+   "sub": "On a $3,000 monthly budget"
+  },
+  {
+   "head": "THE EXAMPLE",
+   "icon": "hook",
+   "hook": "$3,000 A MONTH LAST YEAR, PRICES UP 3.7%",
+   "color": "cyan",
+   "narration": "Three thousand dollars a month last year, prices up three point seven percent.",
+   "sub": "US CPI, 12 months to Nov 2026 (BLS)"
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "$3,000 x 3.7% = $111 MORE A MONTH",
+   "color": "red",
+   "narration": "Three thousand dollars times three point seven percent equals one hundred eleven dollars more a month."
+  },
+  {
+   "head": "ONE YEAR",
+   "icon": "hook",
+   "hook": "$111 x 12 MONTHS = $1,332",
+   "color": "red",
+   "narration": "One hundred eleven dollars times twelve months equals one thousand three hundred thirty two dollars.",
+   "sub": "Same prices for 12 months. Not a forecast."
+  },
+  {
+   "head": "YOUR NUMBER",
+   "icon": "hook",
+   "hook": "TRY YOURS. FOLLOW FOR ONE REAL COST A DAY",
+   "color": "green",
+   "narration": "Try yours. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
