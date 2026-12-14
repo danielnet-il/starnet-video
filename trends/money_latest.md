@@ -1,12 +1,14 @@
-# MONEY TRENDS - run 2026-12-13 (Asia/Jerusalem 20:10)
+# MONEY TRENDS - run 2026-12-14 (Asia/Jerusalem 20:10)
 
 ## SCOUT
-Candidates: (1) US CPI November (released 12-10), (2) holiday delivery fees (AP, 12-13), (3) family Christmas cost, (4) winter heating bills, (5) holiday airfare, (6) falling gas prices. Coffee, subscriptions and card balances excluded (used in the last 14 days).
+Candidates: (1) gas price vs a year ago (AAA, 12-14), (2) Fed rate hike 12-09 and card interest, (3) holiday travel cost. Coffee, subscriptions, card balances and inflation excluded (used in the last 14 days).
 
 ## COLLECTOR
-- BLS CPI release, 2026-12-10: all items +3.7% over 12 months to November 2026. https://www.bls.gov/news.release/cpi.nr0.htm
-- Arithmetic (code): $3,000 x 3.7% = $111 a month; x 12 = $1,332.
+- AAA, 2026-12-14: US average regular $3.417, a year earlier $2.910 (gap $0.507). https://gasprices.aaa.com/
+- AAA, 2026-12-10: "more than 50 cents higher". https://newsroom.aaa.com/2026/12/pump-prices-continue-falling-but-remain-higher-than-last-year/
+- EIA week of 12-07 (via secondary report): $3.464, up 52.4 cents. https://unitedstatestribune.com/business/eia-reports-gas-at-3-464-diesel-5-286/
+- Arithmetic (code): 14 gallons x $0.50 = $7; x 52 = $364.
 
 ## VERIFIER
-First draft REJECTED on wording (independent sub-agent: number and math confirmed; the hook applied $1,332 to any viewer and could read as a forecast). Fixed: "example" hook, $3,000 budget dated "last year", "same prices, not a forecast", budget in the title.
-PICK: 3.7% inflation on a $3,000 monthly budget = $1,332 a year more.
+APPROVE (independent sub-agent), with: avoid a forecast-like headline (changed to "Example: ..."), name AAA and EIA in the caption, keep "Not a forecast".
+PICK: a 50-cent gas price gap, one 14-gallon fill a week = $364 a year.
