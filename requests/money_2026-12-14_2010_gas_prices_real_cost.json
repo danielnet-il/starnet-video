@@ -1,0 +1,53 @@
+{
+ "title": "Gas Is 50 Cents Higher Than a Year Ago: The Real Cost",
+ "caption": "Educational only. Not financial advice. US average $3.42 vs $2.91 a year ago (AAA, Dec 14, 2026; EIA shows a similar gap). Prices have eased lately. 14 gallons a week at a 50-cent gap = $364 a year. Not a forecast. How big is your tank? AI-generated voice.",
+ "hashtags": "#money #gasprices #personalfinance #budgeting",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "EXAMPLE: PRICIER GAS = $364 A YEAR",
+   "color": "yellow",
+   "narration": "Example: pricier gas equals three hundred sixty four dollars a year.",
+   "sub": "One 14-gallon fill a week"
+  },
+  {
+   "head": "THE GAP",
+   "icon": "hook",
+   "hook": "GAS IS ABOUT 50 CENTS UP FROM A YEAR AGO",
+   "color": "cyan",
+   "narration": "Gas is about fifty cents up from a year ago.",
+   "sub": "US average, AAA, Dec 14, 2026"
+  },
+  {
+   "head": "ONE FILL",
+   "icon": "hook",
+   "hook": "14 GALLONS x 50 CENTS = $7 A FILL",
+   "color": "red",
+   "narration": "Fourteen gallons times fifty cents equals seven dollars a fill."
+  },
+  {
+   "head": "ONE YEAR",
+   "icon": "hook",
+   "hook": "$7 x 52 WEEKS = $364",
+   "color": "red",
+   "narration": "Seven dollars times fifty two weeks equals three hundred sixty four dollars.",
+   "sub": "Same gap all year. Not a forecast."
+  },
+  {
+   "head": "YOUR NUMBER",
+   "icon": "hook",
+   "hook": "TRY YOURS. FOLLOW FOR ONE REAL COST A DAY",
+   "color": "green",
+   "narration": "Try yours. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
