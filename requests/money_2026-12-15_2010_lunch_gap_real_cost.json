@@ -1,0 +1,45 @@
+{
+ "title": "A $10 Lunch Gap Costs $2,500 a Year: The Real Cost",
+ "caption": "Educational only. Not financial advice. Assumes a $15 lunch out versus a $5 lunch from home, 5 days a week, 50 working weeks a year, same prices all year. Your numbers will differ. What is your lunch gap? AI-generated voice.",
+ "hashtags": "#money #personalfinance #budgeting #savingmoney",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "A $10 LUNCH GAP COSTS $2,500 A YEAR",
+   "color": "yellow",
+   "narration": "A ten dollar lunch gap costs twenty five hundred dollars a year.",
+   "sub": "Example: $15 out vs $5 at home"
+  },
+  {
+   "head": "THE GAP",
+   "icon": "hook",
+   "hook": "$15 LUNCH OUT - $5 AT HOME = $10",
+   "color": "cyan",
+   "narration": "Say lunch out is fifteen dollars, and lunch at home is five. The gap is ten dollars."
+  },
+  {
+   "head": "ONE YEAR",
+   "icon": "hook",
+   "hook": "$10 x 5 DAYS x 50 WEEKS = $2,500",
+   "color": "red",
+   "narration": "Here is the math. Ten dollars, times five days, times fifty weeks, equals twenty five hundred dollars.",
+   "sub": "Same prices all year. For illustration."
+  },
+  {
+   "head": "YOUR NUMBER",
+   "icon": "hook",
+   "hook": "TRY YOUR OWN LUNCH GAP",
+   "color": "green",
+   "narration": "Try your own lunch gap. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
