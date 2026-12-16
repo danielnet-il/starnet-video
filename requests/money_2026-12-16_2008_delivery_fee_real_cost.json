@@ -1,0 +1,18 @@
+{
+ "title": "A $5 Delivery Fee Costs $780 a Year",
+ "caption": "Five dollars, times three orders a week, times fifty-two weeks is $780 a year, fee only, same price. What is your real cost? Educational only. Not financial advice. AI-generated voice.",
+ "hashtags": "#money #personalfinance #budgeting #savingmoney",
+ "publish": true,
+ "scenes": [
+  {"head": "REAL COST", "icon": "hook", "hook": "A $5 DELIVERY FEE COSTS $780 A YEAR", "color": "yellow",
+   "narration": "A five dollar delivery fee costs seven hundred eighty dollars a year."},
+  {"head": "THE MATH", "icon": "hook", "hook": "$5 x 3 ORDERS x 52 WEEKS = $780", "color": "cyan",
+   "narration": "Five dollars, times three orders, times fifty two weeks, equals seven hundred eighty dollars."},
+  {"head": "FIVE YEARS", "icon": "hook", "hook": "IN 5 YEARS, THAT IS $3,900", "color": "red",
+   "narration": "In five years, that is three thousand nine hundred dollars, at the same price and the same habit."},
+  {"head": "YOUR CHOICE", "icon": "hook", "hook": "SEE THE REAL COST. THEN CHOOSE.", "color": "green",
+   "narration": "See the real cost. Then choose. Follow for one real cost a day."},
+  {"head": "REAL COST", "icon": "outro", "sym": "$", "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."}
+ ]
+}
