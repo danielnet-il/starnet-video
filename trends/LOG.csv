@@ -11,3 +11,4 @@ date,topic,format,hook_type,video_file
 2026-12-14,gas prices vs a year ago real cost,fixed-math + AAA,money-number,videos/money_2026-12-14_2010_gas_prices_real_cost_v2.mp4
 2026-12-15,bitcoin falls with stocks,news,number,videos/2026-12-15_1517_bitcoin_falls_with_stocks.mp4
 2026-12-15,lunch gap real cost,fixed-math,money-number,videos/money_2026-12-15_2010_lunch_gap_real_cost.mp4
+2026-12-16,crypto fear index at 6 extreme fear,news,number,videos/2026-12-16_1517_fear_index_extreme_fear.mp4
