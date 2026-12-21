@@ -1,0 +1,50 @@
+{
+ "title": "Same $300,000 Home Loan: $187 More a Month",
+ "caption": "Educational only. Not financial advice. $300,000, 30-year fixed, principal and interest: 6.21% a year ago vs 7.15% on Dec 17, 2026 (Freddie Mac weekly average; your rate may differ). AI-generated voice.",
+ "hashtags": "#money #personalfinance #mortgage #homebuying",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "SAME HOME LOAN: $187 MORE A MONTH",
+   "color": "yellow",
+   "narration": "Same home loan: one hundred eighty seven dollars more a month."
+  },
+  {
+   "head": "THE LOAN",
+   "icon": "hook",
+   "hook": "$300,000, 30 YEARS. 6.21% THEN, 7.15% NOW",
+   "color": "cyan",
+   "narration": "Three hundred thousand dollars, thirty years. Six point two one percent then, seven point one five percent now."
+  },
+  {
+   "head": "PER MONTH",
+   "icon": "hook",
+   "hook": "$1,839 THEN. $2,026 NOW.",
+   "color": "red",
+   "narration": "One thousand eight hundred thirty nine dollars then. Two thousand twenty six dollars now."
+  },
+  {
+   "head": "PER YEAR",
+   "icon": "hook",
+   "hook": "ABOUT $2,240 MORE A YEAR",
+   "color": "red",
+   "narration": "About two thousand two hundred forty dollars more a year, before taxes and insurance."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "THE RATE IS PART OF THE PRICE",
+   "color": "green",
+   "narration": "The rate is part of the price. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
