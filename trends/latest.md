@@ -1,3 +1,3 @@
-# Trends run 2026-12-16 (autopilot, self-researched)
-Private repo not accessible this run. News pick, 2 publishers: KuCoin daily report (2026-12-16, index 6, rates/stocks cited), Crypto Briefing/TradingView (index drops to 6, extreme fear).
-PICK: Crypto Fear and Greed Index at 6 (extreme fear)
+# Trends run 2026-12-21 (autopilot, self-researched)
+Private repo not accessible this run. News pick, 2 publishers: CryptoTimes and FinanceFeeds (both 2026-12-21, Farside data: about $902M net outflows from US spot bitcoin ETFs, Dec 14-18).
+PICK: Bitcoin ETF outflows, about $900M last week
