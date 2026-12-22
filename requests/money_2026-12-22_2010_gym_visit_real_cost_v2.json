@@ -1,0 +1,50 @@
+{
+ "title": "One Gym Visit Can Cost You $25: The Real Cost",
+ "caption": "Educational only. Not financial advice. Example: a $50 monthly gym fee with 2 visits a month is $25 a visit and $600 a year; 10 visits a month is $5 a visit. Joining and other fees not included. AI-generated voice.",
+ "hashtags": "#money #personalfinance #budgeting #savingmoney",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "ONE GYM VISIT CAN COST YOU $25",
+   "color": "yellow",
+   "narration": "One gym visit can cost you twenty five dollars."
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "PAY $50 A MONTH, GO 2 TIMES = $25 EACH",
+   "color": "cyan",
+   "narration": "Pay fifty dollars a month, go two times, equals twenty five dollars each."
+  },
+  {
+   "head": "GO MORE",
+   "icon": "hook",
+   "hook": "SAME FEE, 10 VISITS: IT IS $5 A VISIT",
+   "color": "green",
+   "narration": "Same fee, ten visits, it is five dollars a visit."
+  },
+  {
+   "head": "ONE YEAR",
+   "icon": "hook",
+   "hook": "THAT IS $600 A YEAR FOR JUST 24 VISITS",
+   "color": "red",
+   "narration": "That is six hundred dollars a year for just twenty four visits."
+  },
+  {
+   "head": "YOUR CHOICE",
+   "icon": "hook",
+   "hook": "COUNT LAST MONTH'S VISITS, THEN DECIDE",
+   "color": "green",
+   "narration": "Count last month's visits, then decide. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
