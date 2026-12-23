@@ -1,0 +1,50 @@
+{
+ "title": "The 52-Week Savings Challenge: $202 in the Last 4 Weeks",
+ "caption": "Educational only. Not financial advice. Example: save $1 in week 1, $2 in week 2, up to $52 in week 52. Total $1,378, no interest. The last 4 weeks add up to $202; starting in January, they fall in December. AI-generated voice.",
+ "hashtags": "#money #personalfinance #budgeting #savingmoney",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "THIS SAVINGS PLAN ASKS $202 IN ONE MONTH",
+   "color": "yellow",
+   "narration": "This savings plan asks two hundred two dollars in one month."
+  },
+  {
+   "head": "THE PLAN",
+   "icon": "hook",
+   "hook": "WEEK 1 SAVE $1, WEEK 52 SAVE $52",
+   "color": "cyan",
+   "narration": "Week one save one dollar, week fifty two save fifty two dollars."
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "$49 + $50 + $51 + $52 = $202",
+   "color": "red",
+   "narration": "Forty nine dollars, plus fifty dollars, plus fifty one dollars, plus fifty two dollars, equals two hundred two dollars."
+  },
+  {
+   "head": "ONE YEAR",
+   "icon": "hook",
+   "hook": "ONE FULL YEAR ADDS UP TO $1,378",
+   "color": "green",
+   "narration": "One full year adds up to one thousand three hundred seventy eight dollars."
+  },
+  {
+   "head": "FLIP IT",
+   "icon": "hook",
+   "hook": "OR START BIG: SAME TOTAL",
+   "color": "green",
+   "narration": "Or start big, same total. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
