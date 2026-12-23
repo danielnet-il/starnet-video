@@ -1,3 +1,3 @@
-# Trends run 2026-12-22 (autopilot, self-researched)
-Private repo not accessible this run. News pick, 2+ publishers: crypto.news (2026-12-21, QCP note), Yahoo Finance / 24/7 Wall St. (2026-12-20), CryptoTimes (2026-12-22): about $10B of bitcoin options on Deribit expire Friday Dec 25, 08:00 UTC.
-PICK: Bitcoin options expiry on Christmas Day, about $10B
+# Trends run 2026-12-23 (autopilot, self-researched)
+Private repo not accessible this run. News pick: CoinDesk (2026-12-22), crypto.news and cryptoticker (2026-12-23): bitcoin topped $48,000 after Anthropic published research notes incl. a Bitcoin post-quantum draft.
+PICK: why did bitcoin jump, quantum notes
