@@ -1,0 +1,50 @@
+{
+ "title": "A 50% Off Sale Can Still Cost You $40: The Real Cost",
+ "caption": "Educational only. Not financial advice. Example: an $80 jacket at 50% off costs $40. If you did not plan to buy it, that is $40 spent, not saved. Three such buys are $120. What did you buy only because it was on sale? AI-generated voice.",
+ "hashtags": "#money #personalfinance #budgeting #savingmoney",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "THIS HOLIDAY SALE DEAL COSTS YOU $40",
+   "color": "yellow",
+   "narration": "This holiday sale deal costs you forty dollars."
+  },
+  {
+   "head": "THE DEAL",
+   "icon": "hook",
+   "hook": "AN $80 JACKET IS 50% OFF, SO THE PRICE IS $40",
+   "color": "cyan",
+   "narration": "An eighty dollar jacket is fifty percent off, so the price is forty dollars."
+  },
+  {
+   "head": "THE CATCH",
+   "icon": "hook",
+   "hook": "IT WAS NEVER ON YOUR LIST BEFORE THE SALE STARTED",
+   "color": "red",
+   "narration": "It was never on your list before the sale started."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "SO YOU SPENT $40 TODAY, YOU DID NOT SAVE $40",
+   "color": "red",
+   "narration": "So you spent forty dollars today, you did not save forty dollars."
+  },
+  {
+   "head": "ADD IT UP",
+   "icon": "hook",
+   "hook": "3 UNPLANNED DEALS LIKE THIS ADD UP TO $120",
+   "color": "green",
+   "narration": "Three unplanned deals like this add up to one hundred twenty dollars. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
