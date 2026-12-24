@@ -1,3 +1,3 @@
-# Trends run 2026-12-23 (autopilot, self-researched)
-Private repo not accessible this run. News pick: CoinDesk (2026-12-22), crypto.news and cryptoticker (2026-12-23): bitcoin topped $48,000 after Anthropic published research notes incl. a Bitcoin post-quantum draft.
-PICK: why did bitcoin jump, quantum notes
+# Trends run 2026-12-24 (autopilot, self-researched; private repo not accessible)
+Christmas Eve: crypto gifts and holiday scams. Checked: Ledger Academy and Cointelegraph Explained both say a real hardware wallet never needs a pre-filled recovery phrase; buy from the maker or an authorized reseller.
+PICK: got a crypto wallet as a gift, check for a pre-filled recovery phrase
