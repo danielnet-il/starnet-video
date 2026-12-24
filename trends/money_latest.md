@@ -1,14 +1,15 @@
-# MONEY TRENDS - run 2026-12-23 (Asia/Jerusalem 20:11)
+# MONEY TRENDS - run 2026-12-24 (Asia/Jerusalem 20:11)
 
 ## SCOUT (run in one session, not as sub-agents)
-1. Unused gift cards (holiday eve). Skipped: the survey figure found is from 2024, not this year.
-2. Christmas inflation / holiday travel 2026. Skipped: not verified in this run.
-3. 52-week savings challenge (New Year timing). Fixed math, no news figures.
-Excluded (used in last 14 days): subscriptions, card balance, inflation, gas, lunch gap, delivery fee, mortgage, gym.
+1. Unused gift cards (Christmas Eve). 
+2. Buy now pay later for holiday shopping.
+3. After-Christmas sales: a discount on something unplanned is money spent. Fixed math.
+Excluded (used in last 14 days): subscriptions, card balance, inflation, gas, lunch gap, delivery fee, mortgage, gym, 52-week challenge.
 
 ## COLLECTOR
-No news figures used. Fixed-math: $1 in week 1, $2 in week 2, up to $52 in week 52.
+Gift cards: the Bankrate figures found are from 2024 and 2020. BNPL: figures not collected or checked.
+Sale: illustrative example, $80 item at 50% off.
 
 ## VERIFIER
-No news topic approved. APPROVE fixed math (checked in code): sum 1..52=1378, sum 49..52=202. Assumptions: one deposit a week, no interest, start in January.
-PICK: 52-week savings challenge, last month cost.
+No news topic approved (gift card data is old, BNPL not checked). APPROVE fixed math (checked in code): 80 x 0.5 = 40, 3 x 40 = 120. Assumptions: illustrative price, item was not planned.
+PICK: after-Christmas sale real cost.
