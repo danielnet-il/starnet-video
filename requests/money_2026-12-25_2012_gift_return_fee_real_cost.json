@@ -1,0 +1,50 @@
+{
+ "title": "Mailing a Gift Back Can Cost You $9.99: The Real Cost",
+ "caption": "Educational only. Not financial advice. Example: a $9.99 fee on a mailed return of a $50 gift leaves $40.01 (Macy's fee for non-members, plus tax, per Quartz and The Krazy Coupon Lady, 2026). Fees and rules vary by store, and in-store returns are often free. Have you ever paid to return a gift? AI-generated voice.",
+ "hashtags": "#money #personalfinance #returns #savingmoney",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "MAILING A GIFT BACK CAN COST $9.99",
+   "color": "yellow",
+   "narration": "Mailing a gift back can cost nine dollars and ninety nine cents."
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "ON A $50 GIFT, THAT LEAVES $40.01",
+   "color": "cyan",
+   "narration": "On a fifty dollar gift, that leaves forty dollars and one cent."
+  },
+  {
+   "head": "THE BITE",
+   "icon": "hook",
+   "hook": "ABOUT 20% IS GONE, JUST FOR MAILING",
+   "color": "red",
+   "narration": "About twenty percent is gone, just for mailing."
+  },
+  {
+   "head": "ADD IT UP",
+   "icon": "hook",
+   "hook": "3 MAILED RETURNS LIKE THIS: $29.97",
+   "color": "red",
+   "narration": "Three mailed returns like this: twenty nine dollars and ninety seven cents."
+  },
+  {
+   "head": "BEFORE YOU SHIP",
+   "icon": "hook",
+   "hook": "CHECK FOR A FREE STORE RETURN",
+   "color": "green",
+   "narration": "Check for a free store return. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
