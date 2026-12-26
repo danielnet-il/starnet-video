@@ -24,3 +24,4 @@ date,topic,format,hook_type,video_file,variant
 2026-12-25,christmas bounce in a thin holiday market,news,number,videos/2026-12-25_1525_christmas_bounce_thin_market.mp4
 2026-12-25,mailed gift return fee real cost,"fixed-math + Quartz, KCL fee",money-number,videos/money_2026-12-25_2012_gift_return_fee_real_cost_v3.mp4
 2026-12-26,coinbase christmas deposit bug exploit,news,question,videos/2026-12-26_1525_coinbase_christmas_exploit.mp4
+2026-12-26,leftover gift card balance real cost,fixed-math,money-number,videos/money_2026-12-26_2010_gift_card_leftover_real_cost.mp4
