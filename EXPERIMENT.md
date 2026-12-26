@@ -44,14 +44,14 @@ These are models. Do not reuse them word for word on a new topic, and keep the n
 In trends/LOG.csv fill the last column `variant` with `new` or `current` for every video made during the trial.
 
 ## 3. Measuring
-`python3 -I trends/trial.py <dir with tt_raw.txt and tt_raw_natsu.txt>` (values of the same-named records in Make datastore 230376, collected on Sundays). Main measure: share of TikTok viewers still watching at second 3. Only videos at least 48 hours old at collection count.
+`python3 -I trends/trial.py <dir with tt_raw.txt and tt_raw_natsu.txt>` (values of the same-named records in Make datastore 230376, collected on Sundays). Main measure: share of TikTok viewers still watching at second 3. Only videos at least 48 hours old at collection, with at least 50 views, count. Videos under 50 views are listed as left out and must be mentioned in the report.
 - `new` is ahead by 6 points or more: `new` becomes the rule.
 - ahead by less than 6: extend the trial 14 days.
 - not ahead: back to `current`.
 
 ## 4. Direction review: is this TYPE of video working at all?
 Checked after the trial (first decision 2027-01-10), then after every further 14 days, for each channel separately, on that period's videos with at least 10 measured.
-NOT WORKING = the better variant is under 30% at second 3 AND the median is under 500 TikTok views per video. (Before the trial Real Cost had 23% and a median of 277.)
+NOT WORKING = the better variant is under 30% at second 3 AND the median is under 500 TikTok views per video. (Before the trial: Real Cost 23% and a median of 277, 7 videos; NaTsU 17% and a median of 210, 6 videos.)
 If NOT WORKING, prepare a new direction that may change everything: topic, format, look, language, audience, platform.
 **Nothing switches by itself.** The review prepares up to 3 directions with samples and one recommendation, and Leo chooses. Until Leo chooses, publishing continues unchanged. This replaces every older "pivot without asking" permission in this repo.
 An approved direction is written here as a new 14-day trial and judged by the same rules.

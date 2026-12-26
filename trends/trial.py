@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 
 TRIAL = (date(2026, 12, 27), date(2027, 1, 9))
 MIN_AGE = timedelta(hours=48)
+MIN_VIEWS = 50  # below this the curve is a handful of people
 
 def posts(text):
     dec = json.JSONDecoder(); i = 0; out = {}
@@ -25,6 +26,7 @@ def rows(text, start, end):
         pub = ts(p['publishedAt']); day = pub.astimezone(ZoneInfo('Asia/Jerusalem')).date()
         if not start <= day <= end or curve.get('3') is None or not a.get('lastUpdated'): continue
         if ts(a['lastUpdated']) - pub < MIN_AGE: continue
+        if a.get('views', 0) < MIN_VIEWS: print(f"  left out (only {a.get('views', 0)} views): {day} {(p.get('content') or '')[:50]}"); continue
         in_trial = TRIAL[0] <= day <= TRIAL[1]
         yield {'day': day, 'variant': ('current' if (day - TRIAL[0]).days % 2 else 'new') if in_trial else 'outside trial',
                's1': curve.get('1', 0), 's3': curve['3'], 'views': a.get('views', 0), 'il': (a.get('audienceCountries') or {}).get('IL'),
