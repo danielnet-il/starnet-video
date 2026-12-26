@@ -1,3 +1,3 @@
-# Trends run 2026-12-25 (autopilot, self-researched; private repo not accessible)
-Christmas Day: bitcoin back near $50,000 (about $49.7k-49.8k, up about 4% in 24h, down about 16% in December) per Cointelegraph and Investing.com (both dated 2026-12-25). Thin holiday volume cited by Investing.com.
-PICK: why a holiday bitcoin jump can be exaggerated (thin market)
+# Trends run 2026-12-26 (autopilot, self-researched; private repo not accessible)
+Coinbase deposit-processing bug exploited on Dec 25; company says corporate cash only, customer funds not affected (CoinDesk, The Hacker News, both 2026-12-25). Trackers estimate about $80-86M; not confirmed by Coinbase.
+PICK: Coinbase Christmas exploit - is customer money safe
