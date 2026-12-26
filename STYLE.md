@@ -1,3 +1,5 @@
+**Read `EXPERIMENT.md` first: it decides today's opening (`new` or `current`) and wins over the scene 1 and pivot rules below. Any change of style or direction needs Leo's approval.**
+
 # STYLE v2 "hook-first" (started 2026-11-21, authorised pivot)
 
 Why: Nov 19-21 videos got 0-1 views. Diagnosis: first frame looked like a loading spinner on black, the same Bitcoin icon appeared on unrelated topics, 8 near-identical posts/day, and nothing in the first second told a viewer why to stay.

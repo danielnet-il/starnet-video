@@ -1,5 +1,7 @@
 # AUTOPILOT (MONEY channel): money psychology + basic economics Shorts
 
+**Read `EXPERIMENT.md` first: it decides today's opening (`new` or `current`) and wins over the scene 1 and pivot rules below. Any change of style or direction needs Leo's approval.**
+
 Same procedure as AUTOPILOT.md (steps 1-7), with these differences. Read LEGAL.md first and obey it.
 
 - Niche: behavioural finance / psychology of money / basic economics for beginners. NOT crypto, NOT stocks tips.
@@ -21,3 +23,4 @@ Same procedure as AUTOPILOT.md (steps 1-7), with these differences. Read LEGAL.m
 - Never touch scenario 9022475 or Team 7 (7997171) except reading executions.
 - Writing rule from the sync feature: the narration of a hook scene must say the same words that are on screen, in the same order (words appear as they are spoken). Scene 1 is shown whole from frame 0.
 - First published video: `requests/money_2026-12-07_0320_coffee_real_cost_v4.json`.
+- Openings trial (2026-12-27 to 2027-01-09): on `new` days scene 1 follows EXPERIMENT.md, so the one big number may first appear in scene 2. This is approved by Leo and overrides "scene 1 hook with ONE number".

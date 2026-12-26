@@ -1,5 +1,7 @@
 # AUTOPILOT: make and publish ONE crypto news Short (run by a scheduled Claude session)
 
+**Read `EXPERIMENT.md` first: it decides today's opening (`new` or `current`) and wins over the scene 1 and pivot rules below. Any change of style or direction needs Leo's approval.**
+
 Owner: Daniel. Goal: ONE English 9:16 explainer Short per day (Leo, 2026-12-07; scheduled 15:17 Asia/Jerusalem) for beginners (YouTube Shorts + TikTok + Telegram).
 You are a fresh session. Work alone, do not ask questions. Report the result in your final message (Hebrew, 3 lines).
 
@@ -51,12 +53,12 @@ You are a fresh session. Work alone, do not ask questions. Report the result in 
 
 1. First run of each day (Asia/Jerusalem): read Make datastore 230376 record `stats_prev` (format `subscribers|totalViews|telegramMembers`), `videoCount` is not stored, so count files in `videos/`. Append one line to `STATS.csv` (`date,subscribers,views,videos_in_repo`) if today's date is not there yet; commit with the request push.
 2. Review every 7 days (Sundays) using STATS.csv: views gained per video and subscriber growth over the last 14 days. If, over 14+ days of autopilot at >=4 videos/day, subscribers gained < 5 AND views gained per video < 5, the current style is failing: PIVOT.
-3. PIVOT = invent a new style yourself, without asking (no spending, LEGAL.md still applies): a fresh format such as a hook-first 20-30 s "myth vs fact" or "1 number that shocks" series with a bolder opening line in the first second, shorter narration, different topic mix (trending questions beginners search for), new title pattern (question/number/warning). Add any new scene icons to engine.html if needed. Record the new style and the date in `STYLE.md` (what changed and why), then continue with it for the next 14 days before judging again. Never delete past videos or touch other channels/scenarios.
+3. SUSPENDED since 2026-12-26: do not pivot on your own, see EXPERIMENT.md section 4 (Leo approves every change of style or direction). Old text, for reference only: PIVOT = invent a new style yourself, without asking (no spending, LEGAL.md still applies): a fresh format such as a hook-first 20-30 s "myth vs fact" or "1 number that shocks" series with a bolder opening line in the first second, shorter narration, different topic mix (trending questions beginners search for), new title pattern (question/number/warning). Add any new scene icons to engine.html if needed. Record the new style and the date in `STYLE.md` (what changed and why), then continue with it for the next 14 days before judging again. Never delete past videos or touch other channels/scenarios.
 4. Mention any pivot in the 3-line Hebrew report.
 
 ## Standing mandate to adapt (Daniel, 2026-11-23: "if something is not working, change it")
 - If something does not work (a run fails, a render breaks, a format gets no views), diagnose it and FIX it in this repo (engine, prepare.py, build.py, workflows, these rules) and keep going, then mention the change in the report and in STYLE.md.
-- You may change on your own: topics, scene style/visuals, hooks, titles/captions, video length, posting frequency (never above 3/day), icons, rules in this file.
+- You may change on your own: topics, and fixes to things that break. Since 2026-12-26 style, visuals, hook rules, format, length and frequency change only through EXPERIMENT.md with Leo's approval.
 - You may NOT change without Daniel: anything that costs money, credentials/tokens/keys, creating accounts, legal items in LEGAL.md (only make them stricter), other Make scenarios or Team 7 itself.
 
 ## Shared status (Daniel's STARNET app reads this)
