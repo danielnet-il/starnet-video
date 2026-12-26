@@ -1,0 +1,50 @@
+{
+ "title": "$28 Can Hide on Old Gift Cards: The Real Cost",
+ "caption": "Educational only. Not financial advice. Illustration only: 4 gift cards with $7 left on each is $28. If $28 went unused every year for 5 years, that is $140 (no interest or inflation counted). How much is sitting on your cards? AI-generated voice.",
+ "hashtags": "#money #personalfinance #giftcards #savingmoney",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "$28 CAN HIDE ON OLD GIFT CARDS",
+   "color": "yellow",
+   "narration": "Twenty eight dollars can hide on old gift cards."
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "4 CARDS x $7 LEFT = $28",
+   "color": "cyan",
+   "narration": "Four cards times seven dollars left equals twenty eight dollars."
+  },
+  {
+   "head": "FIVE YEARS",
+   "icon": "hook",
+   "hook": "EVERY YEAR FOR 5 YEARS, THAT IS $140",
+   "color": "red",
+   "narration": "Every year for five years, that is one hundred forty dollars, if none of it gets used."
+  },
+  {
+   "head": "USE IT FIRST",
+   "icon": "hook",
+   "hook": "USE THE CARD FIRST, THEN PAY THE REST",
+   "color": "green",
+   "narration": "Use the card first, then pay the rest with your own money."
+  },
+  {
+   "head": "ONE SIMPLE STEP",
+   "icon": "hook",
+   "hook": "WRITE EACH BALANCE ON THE CARD",
+   "color": "green",
+   "narration": "Write each balance on the card, so you do not forget it. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
