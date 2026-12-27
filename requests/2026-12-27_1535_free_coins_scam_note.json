@@ -1,0 +1,49 @@
+{
+ "title": "Free Coins in Your Wallet? Check the Note Before You Tap",
+ "caption": "Educational only. Not financial advice. Reports from BSCN and Hokanews describe tiny Pi Network payments with website links in the memo; BSCN says one linked site asks for the 24-word passphrase (Dec 23-24, 2026). AI-generated voice. Have you ever received coins you did not expect? Educational only. Not financial advice.",
+ "hashtags": "#crypto #cryptosafety #cryptoscam #learncrypto",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "SURPRISE",
+   "icon": "hook",
+   "hook": "FREE COINS IN YOUR WALLET. WHY?",
+   "color": "yellow",
+   "narration": "Free coins in your wallet. Why?"
+  },
+  {
+   "head": "THE CATCH",
+   "icon": "hook",
+   "hook": "THE NOTE HAS A TRAP LINK",
+   "color": "red",
+   "narration": "The note has a trap link. Tiny payments carry a website in the memo, reports say."
+  },
+  {
+   "head": "HOW BIG",
+   "icon": "hook",
+   "hook": "ABOUT 1,800 WALLETS",
+   "color": "cyan",
+   "narration": "About eighteen hundred wallets got them in one day on the Pi network, one report found."
+  },
+  {
+   "head": "THE TRAP",
+   "icon": "hook",
+   "hook": "IT ASKS FOR YOUR SECRET WORDS",
+   "color": "red",
+   "narration": "It asks for your secret words. One copycat page wants all twenty four. With them, a thief can empty the wallet."
+  },
+  {
+   "head": "STAY SAFE",
+   "icon": "hook",
+   "hook": "DO NOT TAP. NEVER TYPE THEM",
+   "color": "green",
+   "narration": "Do not tap, and never type them into a link someone sent you. Follow for one crypto lesson a day."
+  },
+  {
+   "head": "STAY SAFE",
+   "icon": "outro",
+   "foot": "Reports as of Dec 27. Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
