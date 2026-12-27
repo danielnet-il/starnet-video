@@ -1,0 +1,51 @@
+{
+ "title": "Pay in 4: You Paid $150 and Still Owe $450",
+ "caption": "Educational only. Not financial advice. Example: 3 purchases of $200 on the same day, pay-in-4, 25% at checkout, the rest every 2 weeks, no fees or interest counted (typical plan per CFPB; terms vary). Do you track yours? AI-generated voice.",
+ "hashtags": "#money #personalfinance #buynowpaylater #budgeting",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "YOU PAID $50, THREE TIMES. ALL DONE?",
+   "color": "yellow",
+   "narration": "You paid fifty dollars, three times. All done?",
+   "sub": "3 BUYS OF $200, EACH SPLIT IN 4"
+  },
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "NO. YOU STILL OWE $450",
+   "color": "red",
+   "narration": "No. You still owe four hundred fifty dollars."
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "$200 IN 4 PARTS: $50 NOW, $150 LATER",
+   "color": "cyan",
+   "narration": "Two hundred dollars in four parts: fifty dollars now, one hundred fifty dollars later."
+  },
+  {
+   "head": "WHAT IS LEFT",
+   "icon": "hook",
+   "hook": "3 BUYS: $150 DUE EVERY 2 WEEKS, 3 TIMES",
+   "color": "red",
+   "narration": "Three buys: one hundred fifty dollars due every two weeks, three times."
+  },
+  {
+   "head": "ONE SIMPLE STEP",
+   "icon": "hook",
+   "hook": "ADD UP WHAT YOU OWE BEFORE YOU BUY",
+   "color": "green",
+   "narration": "Add up what you owe before you buy. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
