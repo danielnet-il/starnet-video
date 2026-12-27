@@ -51,7 +51,7 @@ In trends/LOG.csv fill the last column `variant` with `new` or `current` for eve
 
 ## 4. Direction review: is this TYPE of video working at all?
 Checked after the trial (first decision 2027-01-10), then after every further 14 days, for each channel separately, on that period's videos with at least 10 measured.
-NOT WORKING = the better variant is under 30% at second 3 AND the median is under 500 TikTok views per video. (Before the trial: Real Cost 23% and a median of 277, 7 videos; NaTsU 17% and a median of 210, 6 videos.)
+NOT WORKING = the better variant is under 30% at second 3 AND the median is under 500 TikTok views per video. (Before the trial: Real Cost 22% and a median of 240, 11 videos; NaTsU 17% and a median of 210, 6 videos.)
 If NOT WORKING, prepare a new direction that may change everything: topic, format, look, language, audience, platform.
 **Nothing switches by itself.** The review prepares up to 3 directions with samples and one recommendation, and Leo chooses. Until Leo chooses, publishing continues unchanged. This replaces every older "pivot without asking" permission in this repo.
 An approved direction is written here as a new 14-day trial and judged by the same rules.
