@@ -1,0 +1,49 @@
+{
+ "title": "Why Did Bitcoin Fall Today? Two Stories to Know",
+ "caption": "Educational only. Not financial advice. Dec 28: reports say bitcoin slid under $48,000 as US strikes on Cuba were announced; Mt. Gox-linked wallets also moved about 34,000 BTC (CoinDesk, Cointelegraph, The Block). AI-generated voice. Which did you hear first? Educational only. Not financial advice.",
+ "hashtags": "#bitcoin #crypto #cryptonews #learncrypto",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "TODAY",
+   "icon": "hook",
+   "hook": "BITCOIN SLID BELOW $48,000",
+   "color": "red",
+   "narration": "Bitcoin slid below forty eight thousand dollars today."
+  },
+  {
+   "head": "BIG NEWS",
+   "icon": "hook",
+   "hook": "NEWS HIT: US STRIKES CUBA",
+   "color": "yellow",
+   "narration": "News hit. President Trump announced U S strikes on Cuba, and markets turned nervous, reports say."
+  },
+  {
+   "head": "ALSO TODAY",
+   "icon": "hook",
+   "hook": "MT. GOX COINS MOVED",
+   "color": "cyan",
+   "narration": "Mt. Gox wallets, from an exchange that failed years ago, moved about thirty four thousand bitcoin."
+  },
+  {
+   "head": "KEY POINT",
+   "icon": "hook",
+   "hook": "MOVED IS NOT SOLD",
+   "color": "green",
+   "narration": "Moved is not sold. No sale has been reported, and the reason is unknown."
+  },
+  {
+   "head": "STAY CALM",
+   "icon": "hook",
+   "hook": "CHECK BEFORE YOU REACT",
+   "color": "green",
+   "narration": "Check two sources before you react. Follow for one crypto lesson a day."
+  },
+  {
+   "head": "STAY SAFE",
+   "icon": "outro",
+   "foot": "Reports as of Dec 28. Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
