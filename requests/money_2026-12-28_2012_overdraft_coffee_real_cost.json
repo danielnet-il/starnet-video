@@ -1,0 +1,52 @@
+{
+ "title": "A $5 Coffee Can Cost You $40: The Overdraft Fee",
+ "caption": "Educational only. Not financial advice. Example: a $35 overdraft fee on each item, no small-overdraft cushion, no daily limit under 3. Fees vary (Bankrate 2025 average: $26.77); some banks charge $0. Debit buys are generally declined with no fee if you never opted in. Check your bank. AI-generated voice.",
+ "hashtags": "#money #personalfinance #bankfees #budgeting",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "A $5 COFFEE CAN COST YOU $40",
+   "color": "yellow",
+   "narration": "A five dollar coffee can cost you forty dollars.",
+   "sub": "EXAMPLE: A $35 OVERDRAFT FEE"
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "$5 COFFEE + $35 OVERDRAFT FEE = $40",
+   "color": "cyan",
+   "narration": "Five dollar coffee, plus thirty five dollar overdraft fee, equals forty dollars."
+  },
+  {
+   "head": "THREE TIMES",
+   "icon": "hook",
+   "hook": "3 COFFEES LIKE THAT: $120, NOT $15",
+   "color": "red",
+   "narration": "Three coffees like that: one hundred twenty dollars, not fifteen.",
+   "sub": "IF THE FEE HITS EACH ONE"
+  },
+  {
+   "head": "CHECK YOURS",
+   "icon": "hook",
+   "hook": "SOME BANKS CHARGE LESS, OR NOTHING AT ALL",
+   "color": "green",
+   "narration": "Some banks charge less, or nothing at all."
+  },
+  {
+   "head": "ONE SIMPLE STEP",
+   "icon": "hook",
+   "hook": "TURN ON A LOW BALANCE ALERT",
+   "color": "green",
+   "narration": "Turn on a low balance alert. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
