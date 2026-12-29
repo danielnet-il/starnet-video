@@ -29,3 +29,4 @@ date,topic,format,hook_type,video_file,variant
 2026-12-27,pay-in-4 payments still owed real cost,"fixed-math + CFPB BNPL report",money-question,videos/money_2026-12-27_2015_pay_in_4_real_cost.mp4,new
 2026-12-28,bitcoin falls on Cuba strike news + Mt. Gox move,news,number,videos/2026-12-28_1530_bitcoin_cuba_mtgox.mp4,current
 2026-12-28,overdraft fee on a small coffee real cost,"fixed-math + Bankrate, Motley Fool",money-number,videos/money_2026-12-28_2012_overdraft_coffee_real_cost.mp4,current
+2026-12-29,real Google Doc fake error command trap,safety,question,videos/2026-12-29_1530_google_doc_trap.mp4,new

@@ -1,0 +1,14 @@
+{
+ "title": "Real Google Doc, Fake Error: How Can It Drain Your Crypto?",
+ "caption": "Educational only. Not financial advice. Dec 29: security firm GoPlus warns of real Google Docs that show a fake error and push you to run a command or install an update (crypto.news, KuCoin News). AI-generated voice. Would you have spotted it? Educational only. Not financial advice.",
+ "hashtags": "#crypto #cryptoscam #cryptosafety #learncrypto",
+ "publish": true,
+ "scenes": [
+  {"head":"WAIT","icon":"hook","hook":"REAL GOOGLE DOC. STILL A TRAP. HOW?","color":"yellow","narration":"Real Google doc. Still a trap. How?"},
+  {"head":"THE TRICK","icon":"hook","hook":"THE TEXT ASKS YOU TO RUN A COMMAND","color":"red","narration":"The text asks you to run a command, or install an update, to fix a fake loading error."},
+  {"head":"THE BAIT","icon":"hook","hook":"A JOB OR A DEAL SENDS YOU THERE","color":"cyan","narration":"A job or a deal sends you there. The sender may pose as a recruiter or a partner, the security firm Go Plus warns."},
+  {"head":"THE RISK","icon":"hook","hook":"YOUR KEYS CAN BE STOLEN","color":"red","narration":"Your keys can be stolen, along with passwords and logins, if that software gets in."},
+  {"head":"STAY SAFE","icon":"hook","hook":"NEVER RUN WHAT A DOC TELLS YOU","color":"green","narration":"Never run what a doc tells you. Close it. Follow for one crypto lesson a day."},
+  {"head":"STAY SAFE","icon":"outro","foot":"Reports as of Dec 29. Educational only. Not financial advice.","narration":"Educational only. Not financial advice."}
+ ]
+}
