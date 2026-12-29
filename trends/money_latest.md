@@ -1,15 +1,14 @@
-# MONEY TRENDS - run 2026-12-28 (Asia/Jerusalem 20:10)
+# MONEY TRENDS - run 2026-12-29 (Asia/Jerusalem 20:10)
 
 ## SCOUT
-1. News on 2026-12-28 was mostly markets and rates (gold, silver, oil, mortgage rates): not a good "one everyday number" angle.
-2. USPS price changes from 2027-01-17 (several search results, not verified): possible later topic.
-3. Evergreen fixed math: overdraft fee on a small purchase (not used before).
+1. News on 2026-12-29 (mortgage rates, non-US price rises for 2027): no clear US everyday number.
+2. New-year gym costs: gym angle already used on 2026-12-22.
+3. Evergreen fixed math: out-of-network ATM fee (not used before).
 
 ## COLLECTOR
-- https://www.fool.com/money/research/overdraft-fee-statistics/ : about $35.
-- https://www.bankrate.com/banking/checking/checking-account-survey/ : 2025 average $26.77.
-- https://www.checkbook.org/boston-area/consumers-notebook/articles/Overdraft-Fees-Remain-Costly-Here-s-How-to-Avoid-Them-7991 : waivers and cushions vary.
+- https://www.bankrate.com/banking/checking/checking-account-survey/ : 2025 average $4.86 = $3.22 ATM owner + $1.64 own bank.
+- https://finance.yahoo.com/news/much-atm-fees-193031020.html : same figures (syndicated Bankrate).
 
 ## VERIFIER (sub-agent)
-APPROVE with caveats in caption: $35 is an example, not the average; some banks charge $0 or waive small overdrafts; debit buys generally declined without opt-in. Say "can cost". CFPB $5 cap never took effect (do not mention).
-PICK: $5 coffee + $35 overdraft fee = $40; three = $120.
+APPROVE. One original source (Bankrate study); no 2026 edition found. Say "US average", "can cost"; yearly figure assumes one withdrawal a week; own/in-network ATM avoids these two fees only.
+PICK: $20 cash can cost $24.86; weekly = $252.72 a year in fees.
