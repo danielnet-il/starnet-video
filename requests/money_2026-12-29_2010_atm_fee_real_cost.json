@@ -1,0 +1,54 @@
+{
+ "title": "Your $20 of Cash Is Not $20: The Real Cost of an ATM Fee",
+ "caption": "Educational only. Not financial advice. US average for another bank's ATM: $4.86 (Bankrate 2025 study, large metros). Fees vary; some banks waive or refund them; abroad may cost more. Ever paid it? AI-generated voice.",
+ "hashtags": "#money #personalfinance #bankfees #budgeting",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "YOUR $20 OF CASH IS NOT $20",
+   "color": "yellow",
+   "narration": "Your twenty dollars of cash is not twenty dollars.",
+   "sub": "AT ANOTHER BANK'S ATM"
+  },
+  {
+   "head": "THE ANSWER",
+   "icon": "hook",
+   "hook": "AT ANOTHER BANK'S ATM, IT CAN COST $24.86",
+   "color": "red",
+   "narration": "At another bank's ATM, it can cost twenty four dollars and eighty six cents.",
+   "sub": "BASED ON 2025 U.S. AVERAGE FEES"
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "$3.22 ATM FEE + $1.64 BANK FEE = $4.86",
+   "color": "cyan",
+   "narration": "Three dollars twenty two ATM fee, plus one dollar sixty four bank fee, equals four dollars eighty six."
+  },
+  {
+   "head": "ONCE A WEEK",
+   "icon": "hook",
+   "hook": "ONCE A WEEK, THAT IS $252.72 A YEAR",
+   "color": "red",
+   "narration": "Once a week, that is two hundred fifty two dollars and seventy two cents a year.",
+   "sub": "FEES ONLY, 52 WITHDRAWALS"
+  },
+  {
+   "head": "ONE SIMPLE STEP",
+   "icon": "hook",
+   "hook": "USE YOUR OWN BANK'S ATM",
+   "color": "green",
+   "narration": "Use your own bank's ATM. Follow for one real cost a day.",
+   "sub": "IN-NETWORK SKIPS THESE TWO FEES"
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
