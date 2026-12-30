@@ -1,0 +1,54 @@
+{
+ "title": "Medicare Takes $6.50 of the 2027 Social Security Raise",
+ "caption": "Educational only. Not financial advice. Average retired worker: about $75 more a month in 2027; standard Part B premium up $6.50 to $209.40, usually taken from the check. Yours may differ. Sources: SSA, CMS. AI-generated voice.",
+ "hashtags": "#money #socialsecurity #medicare #retirement",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "MEDICARE TAKES $6.50 OF THE 2027 RAISE",
+   "color": "yellow",
+   "narration": "Medicare takes six dollars fifty of the twenty twenty seven raise.",
+   "sub": "SOCIAL SECURITY, STANDARD PART B"
+  },
+  {
+   "head": "THE RAISE",
+   "icon": "hook",
+   "hook": "AVERAGE RAISE: $75 A MONTH",
+   "color": "cyan",
+   "narration": "Average raise: seventy five dollars a month, for retired workers on Social Security.",
+   "sub": "AVERAGE RETIRED WORKER, ABOUT"
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "$75 - $6.50 = ABOUT $68.50",
+   "color": "red",
+   "narration": "Seventy five dollars, minus six dollars fifty, equals about sixty eight dollars fifty.",
+   "sub": "BEFORE TAXES AND OTHER DEDUCTIONS"
+  },
+  {
+   "head": "ONE YEAR",
+   "icon": "hook",
+   "hook": "$6.50 x 12 MONTHS = $78 A YEAR",
+   "color": "red",
+   "narration": "Six dollars fifty, times twelve months, equals seventy eight dollars a year.",
+   "sub": "THE PREMIUM INCREASE ALONE"
+  },
+  {
+   "head": "CHECK YOURS",
+   "icon": "hook",
+   "hook": "CHECK YOUR JANUARY PAYMENT",
+   "color": "green",
+   "narration": "Check your January payment. Higher incomes pay more. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
