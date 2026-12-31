@@ -1,0 +1,14 @@
+{
+ "title": "Save $10,000 in a Year: What Is That a Day?",
+ "caption": "Educational only. Not financial advice. $10,000 over 365 days is about $27.40 a day, with no interest or returns counted. Too big? $5 a day is $1,825. What daily number fits your budget? AI-generated voice. Educational only. Not financial advice.",
+ "hashtags": "#money #savingmoney #budgeting #newyearsresolution",
+ "publish": true,
+ "scenes": [
+  {"head": "REAL COST", "icon": "hook", "hook": "$10,000 IN A YEAR. HOW MUCH A DAY?", "color": "yellow", "sub": "A SAVINGS GOAL FOR 2027", "narration": "Ten thousand dollars in a year. How much a day?"},
+  {"head": "PER DAY", "icon": "hook", "hook": "$27.40 A DAY FOR 365 DAYS", "color": "red", "sub": "ROUNDED, NO INTEREST COUNTED", "narration": "Twenty seven dollars forty a day, for three hundred sixty five days."},
+  {"head": "PER WEEK", "icon": "hook", "hook": "OR $192.31 A WEEK FOR 52 WEEKS", "color": "cyan", "sub": "SAME GOAL, ROUNDED", "narration": "Or one hundred ninety two dollars thirty one a week, for fifty two weeks."},
+  {"head": "PER MONTH", "icon": "hook", "hook": "OR $833.34 A MONTH FOR 12 MONTHS", "color": "cyan", "sub": "SAME GOAL, ROUNDED", "narration": "Or eight hundred thirty three dollars thirty four a month, for twelve months."},
+  {"head": "START SMALLER", "icon": "hook", "hook": "TOO BIG? $5 A DAY IS $1,825 A YEAR", "color": "green", "sub": "PICK A NUMBER YOUR BUDGET CAN HOLD", "narration": "Too big? Five dollars a day is eighteen hundred twenty five dollars a year. Follow for one real cost a day."},
+  {"head": "REAL COST", "icon": "outro", "sym": "$", "foot": "Educational only. Not financial advice.", "narration": "Educational only. Not financial advice."}
+ ]
+}
