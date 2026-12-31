@@ -1,0 +1,49 @@
+{
+ "title": "$10 Billion in Crypto Stolen in 2026. Whose Money Was It?",
+ "caption": "Educational only. Not financial advice. Dec 31: Chainalysis estimates over $10B in crypto was stolen in 2026; TRM Labs counts nearly $9B in hacks. Binance says it covered its customers. AI-generated voice. Where do you keep yours? Educational only. Not financial advice.",
+ "hashtags": "#crypto #cryptonews #cryptosafety #learncrypto",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "2026",
+   "icon": "hook",
+   "hook": "$10 BILLION STOLEN. FROM WHOM?",
+   "color": "yellow",
+   "narration": "Ten billion dollars stolen. From whom?"
+  },
+  {
+   "head": "THE BIG ONE",
+   "icon": "hook",
+   "hook": "MOSTLY ONE BINANCE HACK",
+   "color": "cyan",
+   "narration": "Mostly one Binance hack. About six billion dollars, and Binance says it covered its customers."
+  },
+  {
+   "head": "BUT ALSO",
+   "icon": "hook",
+   "hook": "PERSONAL WALLETS LOST $1.3B",
+   "color": "red",
+   "narration": "Personal wallets lost one point three billion dollars too, Chainalysis estimates."
+  },
+  {
+   "head": "THE CATCH",
+   "icon": "hook",
+   "hook": "USUALLY NO ONE PAYS YOU BACK",
+   "color": "red",
+   "narration": "Usually no one pays you back, if your own wallet is drained."
+  },
+  {
+   "head": "STAY SAFE",
+   "icon": "hook",
+   "hook": "GUARD YOUR RECOVERY WORDS",
+   "color": "green",
+   "narration": "Guard your recovery words. Never share them. Follow for one crypto lesson a day."
+  },
+  {
+   "head": "STAY SAFE",
+   "icon": "outro",
+   "foot": "Reports as of Dec 31. Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}

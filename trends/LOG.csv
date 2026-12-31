@@ -33,3 +33,4 @@ date,topic,format,hook_type,video_file,variant
 2026-12-29,out-of-network ATM fee real cost,fixed-math + Bankrate 2025 ATM study,money-question,videos/money_2026-12-29_2010_atm_fee_real_cost.mp4,new
 2026-12-30,North Carolina crypto ATM law from Jan 1,news/safety,number,videos/2026-12-30_1525_nc_crypto_atm_law.mp4,current
 2026-12-30,Medicare Part B premium vs Social Security raise 2027 real cost,"news + CMS, SSA",money-number,videos/money_2026-12-30_2012_medicare_raise_real_cost.mp4,current
+2026-12-31,2026 record crypto theft: whose money,news/safety,question,videos/2026-12-31_1525_theft_record_2026.mp4,new
