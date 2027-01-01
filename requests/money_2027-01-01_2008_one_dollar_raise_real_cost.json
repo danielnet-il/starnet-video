@@ -1,0 +1,55 @@
+{
+ "title": "What Is a $1 an Hour Raise Worth in a Year?",
+ "caption": "Educational only. Not financial advice. A $1 an hour raise is $2,080 a year if you work 40 hours a week for 52 paid weeks, before taxes. 16 US states raise their minimum wage on January 1, 2027 (Fast Company, KTVU); amounts differ by state. What would $2,080 cover for you? AI-generated voice. Educational only. Not financial advice.",
+ "hashtags": "#money #personalfinance #minimumwage #paycheck",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "REAL COST",
+   "icon": "hook",
+   "hook": "A $1 RAISE IS $2,080 A YEAR",
+   "color": "yellow",
+   "sub": "PER HOUR, FULL TIME, BEFORE TAXES",
+   "narration": "A one dollar raise is two thousand eighty dollars a year."
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "40 HOURS x 52 WEEKS = 2,080 HOURS",
+   "color": "cyan",
+   "sub": "ASSUMES 52 PAID WEEKS",
+   "narration": "Forty hours times fifty two weeks equals two thousand eighty hours."
+  },
+  {
+   "head": "STARTING TODAY",
+   "icon": "hook",
+   "hook": "16 STATES RAISE THE MINIMUM WAGE",
+   "color": "cyan",
+   "sub": "JANUARY 1, 2027. AMOUNTS DIFFER",
+   "narration": "Sixteen states raise the minimum wage."
+  },
+  {
+   "head": "SMALLER RAISE",
+   "icon": "hook",
+   "hook": "50 CENTS MORE IS $1,040 A YEAR",
+   "color": "green",
+   "sub": "PER HOUR, SAME ASSUMPTIONS",
+   "narration": "Fifty cents more is one thousand forty dollars a year."
+  },
+  {
+   "head": "YOUR PAY",
+   "icon": "hook",
+   "hook": "CHECK YOUR NEXT PAY STUB",
+   "color": "green",
+   "sub": "TAKE-HOME PAY WILL BE LOWER",
+   "narration": "Check your next pay stub. Follow for one real cost a day."
+  },
+  {
+   "head": "REAL COST",
+   "icon": "outro",
+   "sym": "$",
+   "foot": "Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}
