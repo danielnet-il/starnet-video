@@ -36,3 +36,4 @@ date,topic,format,hook_type,video_file,variant
 2026-12-31,2026 record crypto theft: whose money,news/safety,question,videos/2026-12-31_1525_theft_record_2026.mp4,new
 2026-12-31,"save 10,000 in a year, what is that a day (real cost)",fixed-math,money-question,videos/money_2026-12-31_2012_10000_goal_per_day_real_cost.mp4,new
 2027-01-01,"bitcoin fell 43.6% in 2026, gain needed to get back",news,number,videos/2027-01-01_1530_bitcoin_2026_recap.mp4,current
+2027-01-01,"what is a $1 an hour raise worth in a year (real cost)","fixed-math + Fast Company, KTVU",money-number,videos/money_2027-01-01_2008_one_dollar_raise_real_cost_v2.mp4,current
