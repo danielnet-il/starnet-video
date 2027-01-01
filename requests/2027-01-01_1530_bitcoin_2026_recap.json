@@ -1,0 +1,49 @@
+{
+ "title": "Bitcoin Fell 43.6% in 2026. What Gain Would It Take to Get Back?",
+ "caption": "Educational only. Not financial advice. Jan 1: reports (The Defiant, TokenPost) say bitcoin fell 43.6% in 2026, its second losing year in a row. Math, not a forecast. AI-generated voice. Did you expect this? Educational only. Not financial advice.",
+ "hashtags": "#crypto #bitcoin #cryptonews #learncrypto",
+ "publish": true,
+ "scenes": [
+  {
+   "head": "2026",
+   "icon": "hook",
+   "hook": "BITCOIN FELL 43.6% IN 2026",
+   "color": "red",
+   "narration": "Bitcoin fell forty three point six percent in twenty twenty six."
+  },
+  {
+   "head": "IN DOLLARS",
+   "icon": "hook",
+   "hook": "$1,000 BECAME ABOUT $564",
+   "color": "yellow",
+   "narration": "One thousand dollars became about five hundred sixty four dollars, before fees."
+  },
+  {
+   "head": "THE MATH",
+   "icon": "hook",
+   "hook": "TO GET BACK: +77% NEEDED",
+   "color": "cyan",
+   "narration": "To get back, it needs about a seventy seven percent gain. That is math, not a forecast."
+  },
+  {
+   "head": "WHY",
+   "icon": "hook",
+   "hook": "RATES AND QUANTUM FEARS",
+   "color": "yellow",
+   "narration": "Rates and quantum fears. Reports name higher U S interest rates and quantum computing worries."
+  },
+  {
+   "head": "REMEMBER",
+   "icon": "hook",
+   "hook": "BIG FALLS NEED BIGGER GAINS",
+   "color": "green",
+   "narration": "Big falls need bigger gains to recover. Follow for one crypto lesson a day."
+  },
+  {
+   "head": "STAY SMART",
+   "icon": "outro",
+   "foot": "Reports as of Jan 1. Educational only. Not financial advice.",
+   "narration": "Educational only. Not financial advice."
+  }
+ ]
+}

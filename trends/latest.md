@@ -1,8 +1,7 @@
-# Trends run 2026-12-31 (autopilot, self-researched; private repo not accessible)
+# Trends run 2027-01-01 (autopilot, self-researched; private repo not accessible)
 ## SCOUT
-- 2026 crypto theft hits a record (TRM Labs, Chainalysis, Quartz, Yahoo)
-- Bitcoin short squeeze on New Year's Eve (CryptoTicker)
-- Bittensor hack (CryptoTicker)
+- Bitcoin 2026 year-end: -43.6% (The Defiant, TokenPost, Investing.com via Yahoo)
+- Brazil 24h hold on large transfers to self-custody (The Block, Cointelegraph)
 ## VERIFIER
-APPROVED: record theft (TRM Labs, Chainalysis, Quartz). Held back: the other two (single source checked).
-PICK: 2026 crypto theft record, whose money
+APPROVED: year-end recap (The Defiant + TokenPost figures; causes Yahoo/Investing + CryptoBriefing). Brazil: kept for later.
+PICK: bitcoin 2026 year in review, gain needed to get back
